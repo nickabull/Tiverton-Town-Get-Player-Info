@@ -40,7 +40,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -51,7 +53,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -62,7 +66,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -73,7 +79,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -84,7 +92,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -95,7 +105,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -106,7 +118,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -117,7 +131,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -128,7 +144,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -138,10 +156,17 @@
           "offMinute": "80",
           "goalCount": 1,
           "goalMinutes": [
-            "23"
+            "22"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "22",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Aiden Horne",
@@ -152,7 +177,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -165,7 +192,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -176,7 +205,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -187,7 +218,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -198,7 +231,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Caleb Pryce-Hall",
@@ -209,7 +244,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -235,7 +272,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/hungerford-1-1-tiverton",
       "upcoming": false,
       "attendance": 377,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41ed"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41ed",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a19f6ce9ef452b61f41ed",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41ed"
+      }
     },
     {
       "date": "2026-08-11",
@@ -274,7 +316,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -285,7 +329,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -296,7 +342,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -306,10 +354,17 @@
           "offMinute": "",
           "goalCount": 1,
           "goalMinutes": [
-            "3"
+            "2"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "2",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Ed Palmer",
@@ -320,7 +375,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -331,7 +388,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "40"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -342,7 +406,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -353,7 +419,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -364,7 +432,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -375,7 +445,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -386,7 +458,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -399,7 +473,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -410,7 +486,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -421,7 +499,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -432,7 +512,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Caleb Pryce-Hall",
@@ -443,7 +525,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -469,7 +553,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/slough-s-early-nod-does-the-job",
       "upcoming": false,
       "attendance": 416,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f5ce9ef452b61f41af"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f5ce9ef452b61f41af",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a19f5ce9ef452b61f41af",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a19f5ce9ef452b61f41af"
+      }
     },
     {
       "date": "2026-08-15",
@@ -508,7 +597,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -519,7 +610,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -530,7 +623,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -541,7 +636,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -552,7 +649,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -563,7 +662,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -574,7 +675,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -585,7 +688,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -596,7 +701,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -607,7 +714,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -618,7 +727,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -631,7 +742,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -642,7 +755,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -653,7 +768,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -664,7 +781,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Caleb Pryce-Hall",
@@ -675,7 +794,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -701,7 +822,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/westbury-united-1-0-tiverton-town",
       "upcoming": false,
       "attendance": 280,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41e5"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41e5",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a19f6ce9ef452b61f41e5",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a19f6ce9ef452b61f41e5"
+      }
     },
     {
       "date": "2026-08-31",
@@ -739,7 +865,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -750,7 +878,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -761,7 +891,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -772,7 +904,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -783,7 +917,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "65"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -794,7 +935,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -805,7 +948,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -814,9 +959,18 @@
           "onMinute": "",
           "offMinute": "",
           "goalCount": 1,
-          "goalMinutes": [],
+          "goalMinutes": [
+            "44"
+          ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "44",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Finn Roberts",
@@ -833,7 +987,8 @@
               "type": "red_card",
               "minute": "51"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -844,7 +999,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -855,7 +1012,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -868,7 +1027,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -879,7 +1040,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -890,7 +1053,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -901,7 +1066,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -926,7 +1093,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/match-report-tiverton-town-1-2-exmouth-town-slee-blackwell-solicitors-stadium",
       "upcoming": false,
       "attendance": 425,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1a68ce9ef452b61f4286"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1a68ce9ef452b61f4286",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1a68ce9ef452b61f4286",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1a68ce9ef452b61f4286"
+      }
     },
     {
       "date": "2026-09-15",
@@ -965,7 +1137,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -976,7 +1150,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -987,7 +1163,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -998,7 +1176,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -1009,7 +1189,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "75"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -1020,7 +1207,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "61"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -1031,7 +1225,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -1042,7 +1238,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -1051,9 +1249,18 @@
           "onMinute": "",
           "offMinute": "",
           "goalCount": 1,
-          "goalMinutes": [],
+          "goalMinutes": [
+            "79"
+          ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "79",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Aiden Horne",
@@ -1064,7 +1271,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -1075,7 +1284,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -1088,7 +1299,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Karim Coulibaly",
@@ -1099,7 +1312,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -1110,7 +1325,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "88"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -1121,7 +1343,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Caleb Pryce-Hall",
@@ -1132,7 +1356,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -1158,7 +1384,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/defeat-despite-debut-day-delight",
       "upcoming": false,
       "attendance": 402,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1a66ce9ef452b61f4240"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1a66ce9ef452b61f4240",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1a66ce9ef452b61f4240",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1a66ce9ef452b61f4240"
+      }
     },
     {
       "date": "2026-09-29",
@@ -1197,7 +1428,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -1208,7 +1441,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -1219,7 +1454,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -1230,7 +1467,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -1241,7 +1480,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -1252,7 +1493,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "48"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -1262,10 +1510,17 @@
           "offMinute": "",
           "goalCount": 1,
           "goalMinutes": [
-            "64"
+            "65"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "65",
+              "type": "penalty"
+            }
+          ]
         },
         {
           "name": "Aaron Wellington",
@@ -1276,7 +1531,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -1287,7 +1544,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -1298,7 +1557,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -1311,7 +1572,14 @@
             "36"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "36",
+              "type": "normal"
+            }
+          ]
         }
       ],
       "subDetails": [
@@ -1324,7 +1592,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "79"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -1335,7 +1610,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -1346,7 +1623,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -1357,7 +1636,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Caleb Pryce-Hall",
@@ -1368,7 +1649,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -1394,7 +1677,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/late-drama-in-midweek-devon-vs-somerset-battle",
       "upcoming": false,
       "attendance": 182,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f430d"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f430d",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1b0ece9ef452b61f430d",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f430d"
+      }
     },
     {
       "date": "2026-10-03",
@@ -1432,7 +1720,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -1443,7 +1733,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -1454,7 +1746,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -1465,7 +1759,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -1476,7 +1772,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -1487,7 +1785,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -1500,7 +1800,19 @@
             "38"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "62"
+            }
+          ],
+          "officialGoalEvents": [
+            {
+              "minute": "38",
+              "type": "penalty"
+            }
+          ]
         },
         {
           "name": "Aaron Wellington",
@@ -1511,7 +1823,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -1522,7 +1836,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -1533,7 +1849,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -1546,7 +1864,14 @@
             "25"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "25",
+              "type": "normal"
+            }
+          ]
         }
       ],
       "subDetails": [
@@ -1559,7 +1884,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -1570,7 +1897,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -1581,7 +1910,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -1592,7 +1923,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -1617,7 +1950,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/four-first-half-goals-decides-dramatic-encounter",
       "upcoming": false,
       "attendance": 170,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f433e"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f433e",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1b0ece9ef452b61f433e",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1b0ece9ef452b61f433e"
+      }
     },
     {
       "date": "2026-10-06",
@@ -1656,7 +1994,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -1667,7 +2007,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -1678,7 +2020,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -1688,10 +2032,17 @@
           "offMinute": "",
           "goalCount": 1,
           "goalMinutes": [
-            "71"
+            "72"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "72",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Asa Hall",
@@ -1702,7 +2053,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "32"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -1712,10 +2070,17 @@
           "offMinute": "52",
           "goalCount": 1,
           "goalMinutes": [
-            "47"
+            "48"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "48",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Josh Bissett",
@@ -1726,7 +2091,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -1737,7 +2104,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -1748,7 +2117,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -1761,7 +2132,14 @@
             "41"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "41",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Aiden Horne",
@@ -1772,7 +2150,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -1785,7 +2165,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -1796,7 +2178,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -1807,7 +2191,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -1818,7 +2204,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -1829,7 +2217,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -1855,7 +2245,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/tivvy-finally-rewarded-for-good-form",
       "upcoming": false,
       "attendance": 184,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42bb"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42bb",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1aacce9ef452b61f42bb",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42bb"
+      }
     },
     {
       "date": "2026-10-10",
@@ -1894,7 +2289,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -1905,7 +2302,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -1915,11 +2314,22 @@
           "offMinute": "",
           "goalCount": 2,
           "goalMinutes": [
-            "5",
+            "6",
             "76"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "6",
+              "type": "normal"
+            },
+            {
+              "minute": "76",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Matt Wood",
@@ -1930,7 +2340,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -1941,7 +2353,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -1952,7 +2366,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -1963,7 +2379,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -1974,7 +2392,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -1984,10 +2404,17 @@
           "offMinute": "78",
           "goalCount": 1,
           "goalMinutes": [
-            "62"
+            "63"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "63",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Jacob Wellington",
@@ -1998,7 +2425,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -2011,7 +2440,14 @@
             "36"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "36",
+              "type": "normal"
+            }
+          ]
         }
       ],
       "subDetails": [
@@ -2024,7 +2460,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -2035,7 +2473,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -2046,7 +2486,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -2057,7 +2499,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Slough",
@@ -2068,7 +2512,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -2094,7 +2540,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/four-goals-four-unbeaten-for-the-yellows",
       "upcoming": false,
       "attendance": 170,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b78ce9ef452b61f436a"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b78ce9ef452b61f436a",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1b78ce9ef452b61f436a",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1b78ce9ef452b61f436a"
+      }
     },
     {
       "date": "2026-10-13",
@@ -2131,7 +2582,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -2142,7 +2595,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -2153,7 +2608,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "73"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -2164,7 +2626,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "56"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -2175,7 +2644,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "6"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -2188,7 +2664,14 @@
             "11"
           ],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "11",
+              "type": "penalty"
+            }
+          ]
         },
         {
           "name": "Toby Stephens",
@@ -2199,7 +2682,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -2210,7 +2695,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -2221,7 +2708,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -2232,7 +2721,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -2243,7 +2734,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -2256,7 +2749,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -2267,7 +2762,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -2278,7 +2775,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -2302,7 +2801,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/five-hour-round-trip-ends-in-defeat",
       "upcoming": false,
       "attendance": 278,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f438e"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f438e",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1b79ce9ef452b61f438e",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f438e"
+      }
     },
     {
       "date": "2026-10-17",
@@ -2341,7 +2845,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -2352,7 +2858,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ed Palmer",
@@ -2363,7 +2871,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Slough",
@@ -2374,7 +2884,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -2385,7 +2897,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -2396,7 +2910,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -2407,7 +2923,14 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "25"
+            }
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -2418,7 +2941,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -2429,7 +2954,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -2440,7 +2967,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -2451,7 +2980,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -2464,7 +2995,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Billy Tucker",
@@ -2475,7 +3008,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -2486,7 +3021,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -2496,10 +3033,17 @@
           "offMinute": "",
           "goalCount": 1,
           "goalMinutes": [
-            "90+1"
+            "92"
           ],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "92",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Ryan Keates",
@@ -2510,7 +3054,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -2536,7 +3082,12 @@
       "officialReportUrl": "https://www.tivertontownfc.uk/post/portland-floor-tivvy-with-four",
       "upcoming": false,
       "attendance": 305,
-      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f43c3"
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f43c3",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1b79ce9ef452b61f43c3",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1b79ce9ef452b61f43c3"
+      }
     },
     {
       "date": "2026-10-24",
@@ -2575,7 +3126,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -2586,7 +3139,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -2597,7 +3152,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -2608,7 +3165,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -2626,6 +3185,21 @@
           "used": true,
           "penaltyMinutes": [
             "64"
+          ],
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "2",
+              "type": "normal"
+            },
+            {
+              "minute": "28",
+              "type": "normal"
+            },
+            {
+              "minute": "64",
+              "type": "penalty"
+            }
           ]
         },
         {
@@ -2637,7 +3211,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -2648,7 +3224,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -2659,7 +3237,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -2670,7 +3250,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -2681,7 +3263,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -2692,7 +3276,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -2705,7 +3291,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -2716,7 +3304,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -2727,7 +3317,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": true
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -2738,7 +3330,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -2749,7 +3343,9 @@
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -2782,7 +3378,12 @@
           "minute": "64",
           "outcome": "scored"
         }
-      ]
+      ],
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1bf6ce9ef452b61f4401",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f4401"
+      }
     },
     {
       "date": "2026-10-27",
@@ -2823,7 +3424,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -2836,7 +3438,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -2849,7 +3452,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -2862,7 +3466,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -2875,7 +3480,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -2893,7 +3499,8 @@
               "type": "first_yellow_card",
               "minute": "62"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -2904,11 +3511,17 @@
           "offMinute": "",
           "goalCount": 1,
           "goalMinutes": [
-            "90+3"
+            "93"
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "93",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Jacob Wellington",
@@ -2921,7 +3534,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -2934,7 +3548,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -2952,7 +3567,8 @@
               "type": "first_yellow_card",
               "minute": "19"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -2965,7 +3581,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -2980,7 +3597,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": false,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -2995,7 +3613,13 @@
           ],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "69",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Tobias Alsop",
@@ -3008,7 +3632,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -3021,7 +3646,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -3034,7 +3660,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": false,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -3064,7 +3691,12 @@
       "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f442d",
       "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f442d",
       "halfTime": "0-1",
-      "notes": "Bookings: 🟨 Jack Kennell 19′; 🟨 Asa Hall 62′."
+      "notes": "Bookings: 🟨 Jack Kennell 19′; 🟨 Asa Hall 62′.",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1bf6ce9ef452b61f442d",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f442d"
+      }
     },
     {
       "date": "2026-10-31",
@@ -3105,7 +3737,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -3121,9 +3754,10 @@
           "cards": [
             {
               "type": "first_yellow_card",
-              "minute": "10"
+              "minute": "11"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -3136,7 +3770,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -3149,7 +3784,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -3162,7 +3798,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -3175,7 +3812,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -3188,7 +3826,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Owen Howe",
@@ -3204,7 +3843,17 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "5",
+              "type": "normal"
+            },
+            {
+              "minute": "50",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Jacob Wellington",
@@ -3220,9 +3869,10 @@
           "cards": [
             {
               "type": "first_yellow_card",
-              "minute": "56"
+              "minute": "57"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -3240,7 +3890,8 @@
               "type": "first_yellow_card",
               "minute": "55"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -3253,7 +3904,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -3268,7 +3920,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -3281,7 +3934,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Tobias Alsop",
@@ -3294,7 +3948,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Dan Koita",
@@ -3307,7 +3962,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -3320,7 +3976,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -3350,7 +4007,12 @@
       "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c",
       "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c",
       "halfTime": "1-0",
-      "notes": ""
+      "notes": "",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1bf6ce9ef452b61f445c",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c"
+      }
     },
     {
       "date": "2026-11-07",
@@ -3390,7 +4052,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -3403,7 +4066,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -3421,7 +4085,8 @@
               "type": "first_yellow_card",
               "minute": "45"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -3434,7 +4099,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -3449,7 +4115,13 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "59",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Josh Bissett",
@@ -3462,7 +4134,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -3475,7 +4148,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -3488,7 +4162,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -3501,7 +4176,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -3519,7 +4195,8 @@
               "type": "red_card",
               "minute": "48"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -3532,7 +4209,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -3547,7 +4225,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -3560,7 +4239,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -3573,7 +4253,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": false,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -3586,7 +4267,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -3736,7 +4418,12 @@
           }
         }
       ],
-      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4489"
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4489",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1cc3ce9ef452b61f4489",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4489"
+      }
     },
     {
       "date": "2026-11-11",
@@ -3777,7 +4464,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -3790,7 +4478,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -3803,7 +4492,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -3816,7 +4506,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -3829,7 +4520,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -3842,7 +4534,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -3860,6 +4553,12 @@
           "cards": [],
           "penaltyMinutes": [
             "39"
+          ],
+          "officialGoalEvents": [
+            {
+              "minute": "39",
+              "type": "penalty"
+            }
           ]
         },
         {
@@ -3873,7 +4572,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -3886,7 +4586,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jack Kennell",
@@ -3899,7 +4600,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -3912,7 +4614,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -3927,7 +4630,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -3940,7 +4644,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": false,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -3953,7 +4658,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Evander Grubb",
@@ -3966,7 +4672,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -3979,7 +4686,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": false,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -4109,7 +4817,12 @@
           }
         }
       ],
-      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44b6"
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44b6",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1cc3ce9ef452b61f44b6",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44b6"
+      }
     },
     {
       "date": "2026-11-14",
@@ -4150,7 +4863,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -4163,7 +4877,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -4178,10 +4893,11 @@
           "used": true,
           "cards": [
             {
-              "type": "yellow",
+              "type": "first_yellow_card",
               "minute": "26"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -4194,7 +4910,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -4207,7 +4924,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Josh Bissett",
@@ -4220,7 +4938,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -4233,7 +4952,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Dan Koita",
@@ -4248,7 +4968,13 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "40",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Louis Jagger Cane",
@@ -4264,7 +4990,17 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "16",
+              "type": "normal"
+            },
+            {
+              "minute": "35",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Toby Stephens",
@@ -4277,7 +5013,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -4290,7 +5027,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -4305,7 +5043,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -4318,7 +5057,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Evander Grubb",
@@ -4331,7 +5071,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -4344,7 +5085,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -4357,7 +5099,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -4575,7 +5318,12 @@
           }
         }
       ],
-      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44e0"
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44e0",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1cc3ce9ef452b61f44e0",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44e0"
+      }
     },
     {
       "date": "2026-11-21",
@@ -4614,7 +5362,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -4627,7 +5376,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -4640,7 +5390,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -4653,7 +5404,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -4666,7 +5418,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -4683,12 +5436,18 @@
           "used": true,
           "cards": [
             {
-              "type": "yellow",
+              "type": "first_yellow_card",
               "minute": "50"
             }
           ],
           "penaltyMinutes": [
             "64"
+          ],
+          "officialGoalEvents": [
+            {
+              "minute": "64",
+              "type": "penalty"
+            }
           ]
         },
         {
@@ -4702,7 +5461,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -4717,7 +5477,13 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "5",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Jacob Wellington",
@@ -4732,10 +5498,11 @@
           "used": true,
           "cards": [
             {
-              "type": "yellow",
+              "type": "first_yellow_card",
               "minute": "33"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Evander Grubb",
@@ -4750,7 +5517,13 @@
           ],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "28",
+              "type": "normal"
+            }
+          ]
         },
         {
           "name": "Aaron Wellington",
@@ -4763,7 +5536,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -4778,7 +5552,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Toby Stephens",
@@ -4791,7 +5566,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -4804,7 +5580,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -5000,7 +5777,12 @@
           }
         }
       ],
-      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4508"
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4508",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1cc3ce9ef452b61f4508",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4508"
+      }
     },
     {
       "date": "2026-11-23",
@@ -5040,7 +5822,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Mason Winter",
@@ -5053,7 +5836,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Corey Koerner",
@@ -5066,7 +5850,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louie Slough",
@@ -5079,7 +5864,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Matt Wood",
@@ -5092,7 +5878,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Asa Hall",
@@ -5105,7 +5892,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Dan Koita",
@@ -5118,7 +5906,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Louis Jagger Cane",
@@ -5131,7 +5920,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Jacob Wellington",
@@ -5144,7 +5934,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aaron Wellington",
@@ -5157,7 +5948,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Ryan Keates",
@@ -5170,7 +5962,8 @@
           "goalMinutes": [],
           "sub": false,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         }
       ],
       "subDetails": [
@@ -5185,7 +5978,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Finn Roberts",
@@ -5198,7 +5992,8 @@
           "goalMinutes": [],
           "sub": true,
           "used": true,
-          "cards": []
+          "cards": [],
+          "officialGoalEvents": []
         },
         {
           "name": "Aiden Horne",
@@ -5213,10 +6008,11 @@
           "used": true,
           "cards": [
             {
-              "type": "yellow",
+              "type": "first_yellow_card",
               "minute": "70"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         },
         {
           "name": "Evander Grubb",
@@ -5231,10 +6027,11 @@
           "used": true,
           "cards": [
             {
-              "type": "yellow",
+              "type": "first_yellow_card",
               "minute": "74"
             }
-          ]
+          ],
+          "officialGoalEvents": []
         }
       ],
       "players": [
@@ -5399,7 +6196,12 @@
           }
         }
       ],
-      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5"
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1aacce9ef452b61f42e5",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5"
+      }
     }
   ],
   "updated": "2026-11-23T22:16:40.454651+00:00",
