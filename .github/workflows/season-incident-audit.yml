@@ -1,0 +1,120 @@
+name: Southern League season incident reconciliation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/season-incident-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit every completed league fixture against official API
+        run: |
+          python - <<'PY'
+          import json, re, copy, datetime
+          from pathlib import Path
+          from southern_league_api import fetch, team_name, canonical, full_time, get_score
+          data=json.loads(Path('data.json').read_text(encoding='utf-8-sig'))
+          draft=copy.deepcopy(data)
+          reports=[]
+          aliases={'hungerford':'hungerfordtown','dorchester':'dorchestertown','swindonsm':'swindonsupermarine','hartpury':'hartpury','sportingclubinkberrow':'sportingclubinkberrow'}
+          def club(n):
+              k=canonical(n)
+              return aliases.get(k,k)
+          def key(n):
+              return re.sub(r'[^a-z0-9]','',str(n or '').lower())
+          def player(n,people):
+              exact=[p for p in people if key(p['name'])==key(n)]
+              if len(exact)==1:return exact[0]
+              words=str(n or '').lower().replace('-',' ').split()
+              candidates=[p for p in people if len(words)>=2 and all(w in words for w in p['name'].lower().replace('-',' ').split())]
+              return candidates[0] if len(candidates)==1 else None
+          for m in draft['fixtures']:
+              if not re.fullmatch(r'\d+-\d+',str(m.get('result',''))):continue
+              day=m['date']
+              report={'date':day,'opponent':m['opponent'],'issues':[],'changes':[]}
+              reports.append(report)
+              try:
+                  items=fetch(day)
+                  hits=[]
+                  for x in items:
+                      h,a=club(team_name(x,'home')),club(team_name(x,'away'))
+                      expected=club(m['opponent'])
+                      if (h,a)==(('tivertontown',expected) if m['venue']=='H' else (expected,'tivertontown')):
+                          hits.append(x)
+                  if len(hits)!=1:raise ValueError('Expected exactly one official fixture; found '+str(len(hits)))
+                  x=hits[0]
+                  label=' '.join(json.dumps(x.get(k,'')) for k in ('competition','competitionName','competitionTitle','league')).lower()
+                  if not ('one' in label and 'south' in label) or 'central' in label or 'premier' in label:raise ValueError('Competition not confirmed: '+label)
+                  score=get_score(x)
+                  if not full_time(x) or not score:raise ValueError('Official final status or score unavailable')
+                  gf,ga=score if m['venue']=='H' else score[::-1]
+                  if m['result']!=f'{gf}-{ga}':raise ValueError('Score mismatch')
+                  side='home' if m['venue']=='H' else 'away'
+                  tid=str((x.get(side+'Team') or {}).get('_id') or (x.get(side+'Team') or {}).get('id') or x.get(side+'TeamId') or '')
+                  report['matchId']=x.get('_id') or x.get('id')
+                  report['attendance']=x.get('attendance')
+                  report['availableFields']=sorted(x.keys())
+                  people=m.get('starterDetails',[])+m.get('subDetails',[])
+                  events=x.get('events')
+                  if not isinstance(events,list) or not tid:raise ValueError('Official events/team ID missing')
+                  own=[e for e in events if str(e.get('teamId') or '')==tid]
+                  report['officialEvents']=own
+                  report['teamId']=tid
+                  report['unassignedEvents']=[e for e in events if not e.get('teamId') and re.search('GOAL|CARD|SUB',str(e.get('eventType','')),re.I)]
+                  if report['unassignedEvents']:report['issues'].append('Unassigned incidents require review')
+                  cards={}
+                  goals={}
+                  for e in own:
+                      kind=str(e.get('eventType','')).upper()
+                      if not re.search('GOAL|CARD|SUB',kind):continue
+                      name=(e.get('person') or {}).get('name') or e.get('personName')
+                      p=player(name,people)
+                      if p is None:
+                          report['issues'].append('Unmatched event player: '+str(name)+' '+kind)
+                          continue
+                      minute=str(e.get('minute',''))
+                      if not re.fullmatch(r'\d{1,3}(?:\+\d{1,2})?',minute):
+                          report['issues'].append('Invalid event minute: '+str(e));continue
+                      if 'CARD' in kind:cards.setdefault(p['name'],[]).append({'type':kind.lower(),'minute':minute})
+                      if kind in ('GOAL','GOAL_FROM_PENALTY'):goals.setdefault(p['name'],[]).append({'minute':minute,'type':'penalty' if 'PENALTY' in kind else 'normal'})
+                      if 'SUB' in kind:
+                          off=(e.get('personOff') or {}).get('name') or e.get('personOffName')
+                          report.setdefault('officialSubstitutions',[]).append({'on':name,'off':off,'minute':minute})
+                  if sum(map(len,goals.values()))!=gf:report['issues'].append('Official mapped scorer total differs from final goals')
+                  for p in people:
+                      name=p['name']
+                      new=cards.get(name,[])
+                      old=p.get('cards',[])
+                      if old!=new:report['changes'].append({'player':name,'field':'cards','before':old,'official':new})
+                      if new:
+                          p['cards']=new
+                      g=goals.get(name,[])
+                      if g:
+                          p['officialGoalEvents']=g
+                          if [str(v) for v in p.get('goalMinutes',[])]!=[v['minute'] for v in g]:
+                              report['changes'].append({'player':name,'field':'goalMinutes','before':p.get('goalMinutes',[]),'official':g})
+                  report['cardCount']=sum(map(len,cards.values()))
+                  report['goalCount']=sum(map(len,goals.values()))
+              except Exception as e:report['issues'].append(str(e))
+          result={'status':'REVIEW','scope':'Division One South completed matches; no production writes','checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'matches':len(reports),'reports':reports}
+          Path('season-incident-audit.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          Path('season-incident-draft.json').write_text(json.dumps(draft,ensure_ascii=False,indent=2))
+          for r in reports:
+              print(json.dumps({k:v for k,v in r.items() if k not in ('officialEvents','availableFields','unassignedEvents')},ensure_ascii=False))
+          print('AUDITED',len(reports),'matches; review required before publication')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: season-incident-audit
+          path: |
+            season-incident-audit.json
+            season-incident-draft.json
