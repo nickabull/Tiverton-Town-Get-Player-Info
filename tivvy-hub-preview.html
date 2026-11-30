@@ -708,7 +708,7 @@ function toggleAwayTrip(f){
  const panel=document.createElement('section');panel.id='away-trip-dropdown';panel.className='away-trip-dropdown';panel.setAttribute('aria-label','Away trip to '+f.opposition);
  const card=(title,body)=>'<section class="away-card"><h3>'+title+'</h3>'+body+'</section>';
  const paragraph=value=>'<p>'+esc(value)+'</p>';
- panel.innerHTML='<h2>'+esc(f.opposition)+' · Away trip</h2><p class="away-trip-scroll-cue">Scroll for travel information ↓</p><div class="away-trip-scroll" tabindex="0" role="region" aria-label="Travel information">'+(g?'<div class="away-card-grid">'+
+ panel.innerHTML='<h2>'+esc(f.opposition)+(g?.formLabel?' · '+esc(g.formLabel):'')+' · Away trip</h2><p class="away-trip-scroll-cue">Scroll for travel information ↓</p><div class="away-trip-scroll" tabindex="0" role="region" aria-label="Travel information">'+(g?'<div class="away-card-grid">'+
  card('THE GROUND',paragraph(g.ground)+paragraph(g.address))+
  card('ADMISSION',paragraph(g.admission)+'<a href="'+esc(g.tickets)+'" target="_blank" rel="noopener noreferrer">Official club / ticket information ↗</a>')+
  card('BY ROAD',paragraph(g.road)+'<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tiverton%2C+Devon&amp;destination='+encodeURIComponent(g.address)+'&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Open directions ↗</a>')+
@@ -770,6 +770,15 @@ function updateNextKickoff(){
   if(timer)timer.textContent=(days?days+'d ':'')+String(hours).padStart(2,'0')+'h '+String(mins).padStart(2,'0')+'m '+String(secs).padStart(2,'0')+'s';
 }
 const AWAY_GUIDES={
+  bristolmanorfarm:{
+    date:'2026-12-19',ground:'The Creek Community Stadium',address:'Portway, Sea Mills, Bristol, BS9 2EJ',
+    admission:'Adults £10; concessions £6; under-18s and students £4; under-5s free. Check eligibility when booking.',
+    tickets:'https://tickets.bristolmanorfarm.com/event/bristol-manor-farm-afc-v-tiverton-town',
+    road:'From Tiverton take the M5 towards Bristol, then follow directions to the Portway (A4), Sea Mills, BS9 2EJ.',
+    rail:'Sea Mills station is approximately five minutes’ walk from the ground. Check Saturday connections and return services.',
+    parking:'Limited free parking at the ground; check arrangements before departure.',
+    formLabel:'THE FARMY ARMY',before:'Saturday 19 December 2026, 15:00. Reconfirm kick-off, admission and travel with the home club.'
+  },
   exmouthtown:{
     date:'2027-01-02',
     ground:'Search4Local Stadium · King George V Playing Fields',
@@ -1106,7 +1115,7 @@ function sharingMarkup(f){
    details already loaded by the Match Centre. No external GitHub link. */
 function archiveMinute(m){const v=String(m||'').match(/^(\d+)(?:\+(\d+))?/);return v?Number(v[1])+Number(v[2]||0)/100:-1}
 function archivePanelMarkup(f,m){
- if(!m)return '<section id="as-it-happened-panel" class="as-it-happened-panel" hidden><h3>AS IT HAPPENED</h3><p>Verified minute-by-minute incidents have not yet been imported for this match.</p></section>';
+ m=m||{};
  const incidents=[],seen=new Set();
  function add(type,minute,club,name,description){
   if(archiveMinute(minute)<0)return;
@@ -1137,14 +1146,45 @@ function archivePanelMarkup(f,m){
  }
  incidents.sort((a,b)=>archiveMinute(b.minute)-archiveMinute(a.minute));
  const labels={goal:'⚽ GOAL',yellow:'🟨 YELLOW CARD',red:'🟥 RED CARD',sub:'⇅ SUBSTITUTION'};
- const timeline=incidents.length?incidents.map(x=>'<div class="ahi-event" data-minute="'+esc(archiveMinute(x.minute))+'"><span class="ahi-minute">'+esc(x.minute)+"'"+'</span><div class="ahi-card"><div class="ahi-kind ahi-'+x.type+'">'+labels[x.type]+'</div><strong>'+esc(x.name)+'</strong><small>'+esc(x.club)+' · '+esc(x.description)+'</small></div></div>').join(''):'<p>No verified minute-by-minute incidents available.</p>';
+ const timeline=incidents.length?incidents.map(x=>'<div class="ahi-event" data-minute="'+esc(archiveMinute(x.minute))+'"><span class="ahi-minute">'+esc(x.minute)+"'"+'</span><div class="ahi-card"><div class="ahi-kind ahi-'+x.type+'">'+labels[x.type]+'</div><strong>'+esc(x.name)+'</strong><small>'+esc(x.club)+' · '+esc(x.description)+'</small></div></div>').join(''):'<p class="ahi-empty">Checking archived incidents…</p>';
  return '<section id="as-it-happened-panel" class="as-it-happened-panel" hidden><div class="ahi-head"><h3>AS IT HAPPENED</h3><span>FULL TIME · LATEST FIRST</span></div><div class="ahi-teams"><img src="tiverton-town-logo.png" alt="Tiverton Town crest"><strong>'+esc(f.homeAway==='H'?'Tiverton Town':f.opposition)+'</strong><span class="ahi-final">'+esc(String(f.result||'').replace(/^[WDL]\s+/,'').replace('-','–'))+'</span><strong>'+esc(f.homeAway==='H'?f.opposition:'Tiverton Town')+'</strong>'+(crest(f.opposition)?'<img src="'+esc(crest(f.opposition))+'" alt="'+esc(f.opposition)+' crest">':'')+'</div><div class="ahi-timeline">'+timeline+'</div><div class="ahi-x-status" role="status" aria-live="polite">Club commentary will be checked when this archive opens.</div><p class="ahi-note">Verified match-record incidents. Older match commentary may be incomplete; no unverified posts are shown.</p></section>';
 }
 
+async function mergeRetainedArchive(f,root){
+ const base='https://nickabull.github.io/Tiverton-Town-Control-Centre/data/';
+ const get=async url=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+ const [official,manual]=await Promise.allSettled([get(base+'tivvy-programme-postmatch-'+f.date.replace(/-/g,'')+'.json'),get(base+'tivvy-manual-facebook-'+f.date+'.json')]);
+ const insert=(minute,label,name,body,stamp='')=>{
+  const row=document.createElement('div');row.className='ahi-event';row.dataset.minute=String(archiveMinute(minute));
+  const time=document.createElement('span');time.className='ahi-minute';time.textContent=minute!==''?minute+'′':'POST';
+  const card=document.createElement('div');card.className='ahi-card';
+  const heading=document.createElement('div');heading.className='ahi-kind';heading.textContent=label;
+  const title=document.createElement('strong');title.textContent=name;
+  const text=document.createElement('p');text.style.whiteSpace='pre-wrap';text.textContent=body;
+  card.append(heading,title,text);if(stamp){const date=document.createElement('small');date.textContent=new Date(stamp).toLocaleString('en-GB',{timeZone:'Europe/London'});card.append(date)}
+  row.append(time,card);const older=[...root.querySelectorAll('.ahi-event')].find(e=>Number(e.dataset.minute)<Number(row.dataset.minute));if(older)root.insertBefore(row,older);else root.append(row);
+ };
+ let count=0;const j=official.status==='fulfilled'?official.value:null;
+ const expectedHome=f.homeAway==='H'?'Tiverton Town':f.opposition,expectedAway=f.homeAway==='H'?f.opposition:'Tiverton Town';
+ if(j?.verified===true&&j.matchDate===f.date&&club(j.home)===club(expectedHome)&&club(j.away)===club(expectedAway)&&j.incidents){
+  const events=[];for(const [key,label] of [['goals','GOAL'],['yellowCards','YELLOW CARD'],['redCards','RED CARD'],['substitutions','SUBSTITUTION']])for(const e of j.incidents[key]||[])if(archiveMinute(e.minute)>=0&&e.player)events.push({e,label});
+  if(events.length){root.querySelectorAll('.ahi-event:not(.ahi-x-event)').forEach(e=>e.remove());for(const {e,label} of events){insert(String(e.minute),'SOUTHERN LEAGUE · '+label,e.player,e.off?'ON · '+e.off+' OFF':'Official match incident');count++}}
+ }
+ const p=manual.status==='fulfilled'?manual.value:null;let manualCount=0;
+ if(p?.date===f.date&&p.schema==='tivvy.manual-facebook.v1'&&Array.isArray(p.posts)){
+  const seen=new Set();for(const x of p.posts){if(x.source!=='facebook-manual'||!x.id||seen.has(x.id)||!String(x.createdAt).startsWith(f.date)||typeof x.text!=='string'||/\bTEST ONLY\b/i.test(x.text))continue;seen.add(x.id);
+   const m=x.text.trim().match(/^(\d{1,3}(?:\+\d+)?)\s*['’′"”“]/);const minute=m?m[1]:/^full time/i.test(x.text)?'90':/^half time/i.test(x.text)?'45':'';
+   insert(minute,'MANUAL CLUB COMMENTARY',x.author||'Club reporter',x.text,x.createdAt);manualCount++;
+  }
+ }
+ const empty=root.querySelector('.ahi-empty');if(empty){if(count||root.querySelector('.ahi-event:not(.ahi-x-event)'))empty.remove();else empty.textContent='No verified minute-by-minute incidents available.'}
+ return {count,manualCount};
+}
 async function loadArchivedClubPosts(f){
  const panel=openInlineMatch?.querySelector('#as-it-happened-panel'),root=panel?.querySelector('.ahi-timeline'),notice=panel?.querySelector('.ahi-x-status');
  if(!root||!notice||notice.dataset.loaded==='true'||notice.dataset.loading==='true')return;
- notice.dataset.loading='true';notice.textContent='Checking official Tivvy X archive…';
+ notice.dataset.loading='true';notice.textContent='Checking Southern League, manual commentary and official Tivvy X archive…';
+ const retained=await mergeRetainedArchive(f,root);
  try{
   const response=await fetch('https://tivvy-live-collector.nickabull.workers.dev/live?date='+encodeURIComponent(f.date),{cache:'no-store'});
   if(!response.ok)throw Error('Archive unavailable');
@@ -1154,7 +1194,7 @@ async function loadArchivedClubPosts(f){
    p&&String(p.createdAt||'').startsWith(f.date)&&typeof p.text==='string'&&
    String(p.url||'').startsWith('https://x.com/tivertontownfc/status/')&&
    /^[0-9]+$/.test(String(p.url).split('/').at(-1)));
-  if(!posts.length){notice.textContent='No retained official X posts available for this match. Verified incidents are unaffected.';return}
+  if(!posts.length){notice.textContent=retained.count+' official incidents · '+retained.manualCount+' manual posts · no retained X posts.';notice.dataset.loaded='true';return}
   const used=new Set();
   for(const p of posts){
    if(used.has(p.id))continue;used.add(p.id);
@@ -1174,7 +1214,7 @@ async function loadArchivedClubPosts(f){
    const nearby=minute<0?null:items.find(e=>!e.classList.contains('ahi-x-event')&&Math.abs(Number(e.dataset.minute)-minute)<=2);
    if(nearby)nearby.after(row);else{const older=items.find(e=>Number(e.dataset.minute)<minute);if(older)root.insertBefore(row,older);else root.append(row)}
   }
-  notice.dataset.loaded='true';notice.textContent=used.size+' verified club post'+(used.size===1?'':'s')+' recovered.';
+  notice.dataset.loaded='true';notice.textContent=retained.count+' Southern League incidents · '+retained.manualCount+' manual posts · '+used.size+' official X posts recovered.';
  }catch(e){if(panel.isConnected)notice.textContent='Club X posts cannot currently be recovered from the saved collector. Verified incidents remain visible.'}
  finally{notice.dataset.loading='false'}
 }
