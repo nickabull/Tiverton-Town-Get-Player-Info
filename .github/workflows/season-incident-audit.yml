@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/season-incident-audit.yml'
+      - 'southern_league_api.py'
 permissions:
   contents: read
 jobs:
