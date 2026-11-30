@@ -5290,7 +5290,7 @@
         },
         {
           "eventType": "GOAL",
-          "minute": 60,
+          "minute": 59,
           "player": "Zach Rugman",
           "playerOff": "",
           "teamId": "6a0adf9eda5d0d0847a02417",
