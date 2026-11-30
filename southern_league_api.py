@@ -105,7 +105,7 @@ def fetch(day):
         "withEvents": 1, "period": "Custom",
         "startDate": day + "T00:00:00.000Z",
         "endDate": day + "T23:59:59.999Z",
-        "limit": 1000, "status": "any",
+        "limit": 100, "status": "any",
     }
     request = Request(ENDPOINT + "?" + urlencode(params), headers={
         "Accept": "application/json", "User-Agent": "Mozilla/5.0 (compatible; TivertonTownMatchCentre/1.0)",
