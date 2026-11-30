@@ -32,7 +32,9 @@ jobs:
           def key(n):
               return re.sub(r'[^a-z0-9]','',str(n or '').lower())
           def player(n,people):
-              exact=[p for p in people if key(p['name'])==key(n)]
+              aliases={'edwardgeorgepalmer':'edpalmer','joshuawilliambissett':'joshbissett','matthewliamwood':'mattwood','louieslough':'louisslough','calebjamesmichaelprycehall':'calebpricehall'}
+              nk=key(n)
+              exact=[p for p in people if key(p['name'])==nk or key(p['name'])==aliases.get(nk)]
               if len(exact)==1:return exact[0]
               words=str(n or '').lower().replace('-',' ').split()
               candidates=[p for p in people if len(words)>=2 and all(w in words for w in p['name'].lower().replace('-',' ').split())]
@@ -68,6 +70,7 @@ jobs:
                   if not isinstance(events,list) or not tid:raise ValueError('Official events/team ID missing')
                   own=[e for e in events if str(e.get('teamId') or '')==tid]
                   report['officialEvents']=own
+                  report['rawIncidentSummary']=[{'kind':e.get('eventType'),'minute':e.get('minute'),'name':(e.get('person') or {}).get('name') or e.get('personName'),'off':(e.get('personOff') or {}).get('name') or e.get('personOffName')} for e in own]
                   report['teamId']=tid
                   report['unassignedEvents']=[e for e in events if not e.get('teamId') and re.search('GOAL|CARD|SUB',str(e.get('eventType','')),re.I)]
                   if report['unassignedEvents']:report['issues'].append('Unassigned incidents require review')
