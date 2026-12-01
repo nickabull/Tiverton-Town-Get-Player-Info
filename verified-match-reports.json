@@ -3,7 +3,8 @@
   "note": "Verified match details are reapplied after automated scraping so substitutions and lineups are not lost.",
   "reportUrls": {
     "2026-10-10": "https://www.tivertontownfc.uk/post/four-goals-four-unbeaten-for-the-yellows",
-    "2026-10-13": "https://www.tivertontownfc.uk/post/five-hour-round-trip-ends-in-defeat"
+    "2026-10-13": "https://www.tivertontownfc.uk/post/five-hour-round-trip-ends-in-defeat",
+    "2026-11-23": "https://www.tivertontownfc.uk/post/supermarine-sink-tivvy-as-unbeaten-run-ends"
   },
   "fixtures": [
     {
@@ -1767,6 +1768,425 @@
       "attendance": 520,
       "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f4508",
       "verificationNotes": "Full player XI, used substitutes, scorer times, substitution times and Tiverton cards checked against user-supplied screenshot of official Southern League match sheet on 21 Nov 2026. Three unused substitute slots displayed as N/A by source; no extra players inferred."
+    },
+    {
+      "date": "2026-11-23",
+      "venue": "A",
+      "opponent": "Swindon Supermarine",
+      "opponentLogoUrl": "",
+      "result": "0-1",
+      "goalscorers": "",
+      "starters": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Aaron Wellington",
+        "Ryan Keates"
+      ],
+      "subs": [
+        "Josh Bissett",
+        "Finn Roberts",
+        "Aiden Horne",
+        "Evander Grubb"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Mason Winter",
+          "number": 2,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Corey Koerner",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "82",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louie Slough",
+          "number": 4,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Matt Wood",
+          "number": 5,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Asa Hall",
+          "number": 8,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Koita",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "20",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "67",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Josh Bissett",
+          "number": 7,
+          "captain": false,
+          "position": null,
+          "onMinute": "20",
+          "offMinute": "46",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Finn Roberts",
+          "number": 12,
+          "captain": false,
+          "position": null,
+          "onMinute": "82",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aiden Horne",
+          "number": 17,
+          "captain": false,
+          "position": null,
+          "onMinute": "46",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "70"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Evander Grubb",
+          "number": 18,
+          "captain": false,
+          "position": null,
+          "onMinute": "67",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "74"
+            }
+          ],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Aaron Wellington",
+        "Ryan Keates",
+        "Josh Bissett",
+        "Finn Roberts",
+        "Aiden Horne",
+        "Evander Grubb"
+      ],
+      "squadUrl": "",
+      "fwpUrl": "",
+      "officialReportUrl": "https://www.tivertontownfc.uk/post/supermarine-sink-tivvy-as-unbeaten-run-ends",
+      "upcoming": false,
+      "detailsLevel": "verified-teamsheet",
+      "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5",
+      "notes": "Official Southern League match sheet: Swindon Supermarine 1–0 Tiverton Town. Attendance 178. Tiverton bookings: Aiden Horne 70′; Evander Grubb 74′.",
+      "attendance": 178,
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5",
+      "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5",
+      "verificationNotes": "Tiverton Starting XI, four named substitutes, substitution times, two yellow cards and attendance checked against user-supplied 23 Nov 2026 Southern League match sheet screenshots. Blank fifth substitute displayed as N/A by source; not invented. Opponent scorer details not part of this teamsheet extract.",
+      "officialIncidents": [
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 20,
+          "player": "Joshua William Bissett",
+          "playerOff": "Louis Jagger Cane",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 46,
+          "player": "Aiden Lee Horne",
+          "playerOff": "Joshua William Bissett",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 59,
+          "player": "Zach Rugman",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 67,
+          "player": "Evander Marvin Grubb",
+          "playerOff": "Aaron Wellington",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 67,
+          "player": "Olly Case",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 69,
+          "player": "Joe Shepherd",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 70,
+          "player": "Aiden Lee Horne",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 74,
+          "player": "Evander Marvin Grubb",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 76,
+          "player": "Sal Abubakar",
+          "playerOff": "Tyger-J Hall",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 76,
+          "player": "Conor Lynch",
+          "playerOff": "Dan Warre",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 82,
+          "player": "Finn Roberts",
+          "playerOff": "Corey Hayden Koerner",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 94,
+          "player": "Jacob Bancroft",
+          "playerOff": "Marcel Lewis",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        }
+      ],
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1aacce9ef452b61f42e5",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5"
+      }
     }
   ],
   "verifiedCards": {
