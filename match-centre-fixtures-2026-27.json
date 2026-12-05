@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T22:14:35.140Z - final result and teamsheet verified",
+  "updated": "2026-12-05T17:33:00Z - verified full-time import",
   "source": "Tiverton Town FC Wix CMS Import1",
   "fixtures": [
     {
@@ -415,10 +415,10 @@
       "opposition": "SWINDON SUPERMARINE",
       "homeAway": "H",
       "competition": "SLD1S",
-      "result": "",
-      "scorers": "",
+      "result": "L 2-5",
+      "scorers": "L Jagger Cane 22', 90+4' (pen)",
       "kickOff": "15:00",
-      "notes": ""
+      "notes": "FT; HT 1-2. Attendance 250. Referee Matthew Uren. Verified Southern League match sheet screenshots."
     },
     {
       "id": "2bddc3b8-5ca2-416f-a348-90f4602b6b32",

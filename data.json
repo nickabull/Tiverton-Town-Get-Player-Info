@@ -6203,9 +6203,295 @@
         "matchId": "6a5a1aacce9ef452b61f42e5",
         "source": "https://www.southern-football-league.co.uk/match/6a5a1aacce9ef452b61f42e5"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "H",
+      "opponent": "Swindon Supermarine",
+      "opponentLogoUrl": "",
+      "result": "2-5",
+      "goalscorers": "Louis Jagger Cane 22', 90+4' (pen)",
+      "starters": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Evander Grubb",
+        "Aaron Wellington"
+      ],
+      "subs": [
+        "Finn Roberts",
+        "Toby Stephens",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Mason Winter",
+          "number": 2,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Corey Koerner",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "65",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louie Slough",
+          "number": 4,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Matt Wood",
+          "number": 5,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Koita",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 2,
+          "goalMinutes": [
+            "22",
+            "90+4"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "22",
+              "type": "normal"
+            },
+            {
+              "minute": "90+4",
+              "type": "penalty"
+            }
+          ]
+        },
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jack Kennell",
+          "number": 14,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "65",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Evander Grubb",
+          "number": 18,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "80",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "81",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "49"
+            }
+          ],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Finn Roberts",
+          "number": 12,
+          "captain": false,
+          "position": null,
+          "onMinute": "65",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Toby Stephens",
+          "number": 15,
+          "captain": false,
+          "position": null,
+          "onMinute": "65",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aiden Horne",
+          "number": 17,
+          "captain": false,
+          "position": null,
+          "onMinute": "80",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "position": null,
+          "onMinute": "81",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Evander Grubb",
+        "Aaron Wellington",
+        "Finn Roberts",
+        "Toby Stephens",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "squadUrl": "",
+      "fwpUrl": "",
+      "officialReportUrl": "",
+      "upcoming": false,
+      "detailsLevel": "verified-teamsheet",
+      "notes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Aaron Wellington booked 49'. Four named substitutes used; fifth slot N/A. Two substitutions at 65' verified, individual pairings not established. Opponent incidents not supplied.",
+      "attendance": 250,
+      "attendanceSource": "Southern League match sheet screenshot supplied by club editor",
+      "verificationNotes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Aaron Wellington booked 49'. Four named substitutes used; fifth slot N/A. Two substitutions at 65' verified, individual pairings not established. Opponent incidents not supplied.",
+      "halfTime": "1-2",
+      "referee": "Matthew Uren"
     }
   ],
-  "updated": "2026-11-23T22:16:40.454651+00:00",
+  "updated": "2026-12-05 17:33:00 UTC",
   "source": "https://www.tivvyarchive.co.uk/season.php?year=2026",
   "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c",
   "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c"
