@@ -525,6 +525,10 @@ body.home-summary .latest-result .row{grid-template-columns:94px minmax(150px,1f
 .ahi-card{background:#141517;border:1px solid #444;border-left:4px solid var(--y);padding:9px 12px;flex:1;min-width:0}
 .ahi-card .ahi-kind{font:20px Anton,Impact,sans-serif;color:#72baff}
 .ahi-card .ahi-kind.ahi-red{color:#ff7078}.ahi-card .ahi-kind.ahi-yellow{color:#ffe75c}.ahi-card .ahi-kind.ahi-sub{color:#9ae1bc}
+.ahi-card .ahi-team{display:block;font-size:13px;font-weight:700;color:#d2d5da;margin:3px 0 8px}
+.ahi-card .ahi-on{color:#65db9c;font-weight:700}.ahi-card .ahi-off{color:#ff7078;font-weight:700}
+.ahi-card .ahi-goal-player{color:#72baff}.ahi-card .ahi-booked{color:#ffe75c}.ahi-card .ahi-dismissed{color:#ff7078}.ahi-card .ahi-penalty{color:#ff82c8}
+.ahi-card.ahi-official-goal{border-left-color:#72baff}.ahi-card.ahi-official-yellow{border-left-color:#ffe75c}.ahi-card.ahi-official-red{border-left-color:#ff7078}.ahi-card.ahi-official-sub{border-left-color:#65db9c}.ahi-card.ahi-official-penalty{border-left-color:#ff82c8}
 .ahi-card strong{display:block;font-size:17px;overflow-wrap:anywhere}.ahi-card small{display:block;color:#ccc;font-size:13px}
 .ahi-note{font-size:12px;color:#bbb}
 @media(max-width:700px){.inline-match-panel .share-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.inline-match-panel .share-actions>*{font-size:16px!important}.ahi-teams{gap:7px}.ahi-teams strong{font-size:15px}.ahi-teams img{width:37px;height:37px}}
@@ -627,7 +631,7 @@ const comp=s=>{let a=String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');if(a.i
 const date=s=>{const d=new Date(String(s||'')+'T12:00:00Z');return isNaN(d)?String(s||''):d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})};
 function crest(s){const key=club(s),x=CLUBS[key];return x?'https://static.wixstatic.com/media/'+x:(EXTRA_CRESTS[key]||'')}
 function matchFor(f){return details.find(m=>m.date===f.date&&club(m.opponent)===club(f.opposition)&&m.venue===f.homeAway&&comp(m.competition)===comp(f.competition)&&m.starterDetails?.length)||details.find(m=>m.date===f.date&&club(m.opponent)===club(f.opposition)&&m.venue===f.homeAway&&comp(m.competition)===comp(f.competition))||null}
-function goals(f,m){if(m){const events=[...(m.starterDetails||[]),...(m.subDetails||[])].flatMap(p=>(p.goalMinutes||[]).map(min=>({name:p.name,min,penalty:(p.penaltyMinutes||[]).includes(String(min))})));if(events.length)return events.map(e=>(e.penalty?'<span style="color:#d71f88">⚽ PEN</span>':'⚽')+' '+esc(e.name)+' <span class="goal-time">'+esc(e.min)+"'</span>").join(', ');if(m.scorerSummary?.length)return m.scorerSummary.map(p=>{const n=NAMES[String(p.name).toLowerCase()]||p.name;if(p.minutes?.length)return p.minutes.map(t=>'⚽ '+esc(n)+' <span class="goal-time">'+esc(t)+"'</span>").join(', ');return '⚽ '+esc(n)+(p.count>1?' ×'+esc(p.count):'')}).join(', ')}
+function goals(f,m){if(m){const events=[...(m.starterDetails||[]),...(m.subDetails||[])].flatMap(p=>(p.goalMinutes||[]).map(min=>({name:p.name,min,penalty:(p.penaltyMinutes||[]).includes(String(min))||(p.officialGoalEvents||[]).some(e=>String(e.minute)===String(min)&&e.type==='penalty')})));if(events.length)return events.map(e=>(e.penalty?'<span style="color:#d71f88">⚽ PEN</span>':'⚽')+' '+esc(e.name)+' <span class="goal-time">'+esc(e.min)+"'</span>").join(', ');if(m.scorerSummary?.length)return m.scorerSummary.map(p=>{const n=NAMES[String(p.name).toLowerCase()]||p.name;if(p.minutes?.length)return p.minutes.map(t=>'⚽ '+esc(n)+' <span class="goal-time">'+esc(t)+"'</span>").join(', ');return '⚽ '+esc(n)+(p.count>1?' ×'+esc(p.count):'')}).join(', ')}
 return String(f.scorers||'').split(',').map(part=>{const text=part.trim();if(!text)return '';if(/^\d+(?:\+\d+)?['’′]$/.test(text))return '⚽ <span class="goal-time">'+esc(text)+'</span>';const timed=text.match(/^(.+?)\s+(\d+(?:\+\d+)?)[\u0027’′]\s*(?:\(\s*(pen|penalty)\s*\))?$/i);if(timed){const name=NAMES[timed[1].toLowerCase().replace(/\./g,'')]||timed[1];return (timed[3]?'<span style="color:#d71f88">⚽ PEN</span>':'⚽')+' '+esc(name)+' <span class="goal-time">'+esc(timed[2])+"'</span>";}const found=text.match(/^(.+?)\s+(x\d+|\d+['’′]?|\d+\+\d+['’′]?)$/i);const name=found?found[1]:text;const full=NAMES[name.toLowerCase().replace(/\./g,'')]||name;return '⚽ '+esc(full)+(found?' '+esc(found[2].replace(/^x/,'×')):'')}).filter(Boolean).join(', ')}
 function matchScore(f){
  const stored=String(f.result||'').trim().match(/^(W|D|L|ABD)\s+(\d+)\s*[-–]\s*(\d+)$/i);
@@ -1113,6 +1117,20 @@ function sharingMarkup(f){
 
 /* Archived match incidents are reconstructed from the same verified match
    details already loaded by the Match Centre. No external GitHub link. */
+const ARCHIVE_NAMES={...NAMES,'joshua william bissett':'Josh Bissett','jacob robert wellington':'Jacob Wellington','matthew liam wood':'Matt Wood','corey hayden koerner':'Corey Koerner','evander marvin grubb':'Evander Grubb','jack william kennell':'Jack Kennell','aiden lee horne':'Aiden Horne','ryan richard keates':'Ryan Keates','louis jagger cane':'Louis Jagger Cane'};
+function archiveName(raw){const name=String(raw||'').trim().replace(/\s+/g,' ');return ARCHIVE_NAMES[name.toLowerCase()]||name}
+function archiveTeam(e,j){
+ const id=String(e.teamId||''),tivvy='6a0adf9eda5d0d0847a02400';
+ if(id===tivvy)return 'Tiverton Town';
+ const opponent=club(j.home)===club('Tiverton Town')?j.away:j.home;
+ if(id==='6a0adf9eda5d0d0847a02417'&&club(opponent)===club('Swindon Supermarine'))return opponent;
+ const ids=new Set(Object.values(j.incidents||{}).flatMap(x=>Array.isArray(x)?x:[]).map(x=>String(x.teamId||'')).filter(Boolean));
+ if(id&&ids.has(tivvy)&&ids.size===2&&ids.has(id))return opponent;
+ if(id)return 'Team unconfirmed';
+ const name=archiveName(e.player).toLowerCase(),known=rows=>rows.some(p=>archiveName(p.name).toLowerCase()===name);
+ const h=known([...(j.starters||[]),...(j.substitutes||[])]),a=known([...(j.opponentStarters||[]),...(j.opponentSubstitutes||[])]);
+ return h!==a?(h?'Tiverton Town':opponent):'Team unconfirmed';
+}
 function archiveMinute(m){const v=String(m||'').match(/^(\d+)(?:\+(\d+))?/);return v?Number(v[1])+Number(v[2]||0)/100:-1}
 function archivePanelMarkup(f,m){
  m=m||{};
@@ -1125,7 +1143,7 @@ function archivePanelMarkup(f,m){
  }
  const players=[...(m.starterDetails||[]),...(m.subDetails||[])];
  for(const p of players){
-  for(const min of p.goalMinutes||[])add('goal',min,'Tiverton Town',p.name,((p.penaltyMinutes||[]).includes(String(min))?'Penalty goal':'Goal'));
+  for(const min of p.goalMinutes||[])add('goal',min,'Tiverton Town',p.name,((p.penaltyMinutes||[]).includes(String(min))||(p.officialGoalEvents||[]).some(e=>String(e.minute)===String(min)&&e.type==='penalty')?'Penalty goal':'Goal'));
   for(const c of p.cards||[]){
    const red=/red|second_yellow/i.test(String(c.type||''));
    add(red?'red':'yellow',c.minute,'Tiverton Town',p.name,red?'Red card':'Yellow card');
@@ -1133,8 +1151,9 @@ function archivePanelMarkup(f,m){
  }
  for(const p of m.subDetails||[]){
   if(!p.used||!p.onMinute)continue;
-  const outgoing=players.find(x=>x.name!==p.name&&String(x.offMinute||'')===String(p.onMinute));
-  add('sub',p.onMinute,'Tiverton Town',p.name+' ON',outgoing?outgoing.name+' OFF':'Substitution');
+  const incoming=(m.subDetails||[]).filter(x=>x.used&&String(x.onMinute)===String(p.onMinute));
+  const outgoing=players.filter(x=>x.name!==p.name&&String(x.offMinute||'')===String(p.onMinute));
+  add('sub',p.onMinute,'Tiverton Town',archiveName(p.name)+' ON',incoming.length===1&&outgoing.length===1?archiveName(outgoing[0].name)+' OFF':'Outgoing player not individually confirmed');
  }
  // Opposition goals are explicitly recorded in the approved 7 and 14 Nov reports.
  if(f.date==='2026-11-07'&&club(f.opposition)===club('Sporting Club Inkberrow')){
@@ -1154,21 +1173,40 @@ async function mergeRetainedArchive(f,root){
  const base='https://nickabull.github.io/Tiverton-Town-Control-Centre/data/';
  const get=async url=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
  const [official,manual]=await Promise.allSettled([get(base+'tivvy-programme-postmatch-'+f.date.replace(/-/g,'')+'.json'),get(base+'tivvy-manual-facebook-'+f.date+'.json')]);
- const insert=(minute,label,name,body,stamp='')=>{
+ const insert=(minute,label,name,body,stamp='',incident=null)=>{
   const row=document.createElement('div');row.className='ahi-event';row.dataset.minute=String(archiveMinute(minute));
   const time=document.createElement('span');time.className='ahi-minute';time.textContent=minute!==''?minute+'′':'POST';
   const card=document.createElement('div');card.className='ahi-card';
   const heading=document.createElement('div');heading.className='ahi-kind';heading.textContent=label;
   const title=document.createElement('strong');title.textContent=name;
   const text=document.createElement('p');text.style.whiteSpace='pre-wrap';text.textContent=body;
-  card.append(heading,title,text);if(stamp){const date=document.createElement('small');date.textContent=new Date(stamp).toLocaleString('en-GB',{timeZone:'Europe/London'});card.append(date)}
+  if(incident){
+   const kind=incident.kind;card.classList.add('ahi-official-'+kind);heading.classList.add('ahi-'+kind);
+   const team=document.createElement('span');team.className='ahi-team';team.textContent=incident.team;
+   title.textContent=archiveName(name);
+   if(kind==='sub'){
+    title.classList.add('ahi-on');title.textContent='▲ ON · '+archiveName(name);
+    text.className=incident.off?'ahi-off':'';text.textContent=incident.off?'▼ OFF · '+archiveName(incident.off):'Outgoing player not individually confirmed';
+   }else if(kind==='goal'){title.classList.add('ahi-goal-player');if(incident.penalty){card.classList.add('ahi-official-penalty');heading.classList.add('ahi-penalty');title.classList.add('ahi-penalty')}}
+   else if(kind==='yellow'){title.classList.add('ahi-booked');}
+   else if(kind==='red'){title.classList.add('ahi-dismissed');}
+   card.append(heading,team,title,text);
+  }else{card.append(heading,title,text)}
+  if(stamp){const date=document.createElement('small');date.textContent=new Date(stamp).toLocaleString('en-GB',{timeZone:'Europe/London'});card.append(date)}
   row.append(time,card);const older=[...root.querySelectorAll('.ahi-event')].find(e=>Number(e.dataset.minute)<Number(row.dataset.minute));if(older)root.insertBefore(row,older);else root.append(row);
  };
  let count=0;const j=official.status==='fulfilled'?official.value:null;
  const expectedHome=f.homeAway==='H'?'Tiverton Town':f.opposition,expectedAway=f.homeAway==='H'?f.opposition:'Tiverton Town';
  if(j?.verified===true&&j.matchDate===f.date&&club(j.home)===club(expectedHome)&&club(j.away)===club(expectedAway)&&j.incidents){
   const events=[];for(const [key,label] of [['goals','GOAL'],['yellowCards','YELLOW CARD'],['redCards','RED CARD'],['substitutions','SUBSTITUTION']])for(const e of j.incidents[key]||[])if(archiveMinute(e.minute)>=0&&e.player)events.push({e,label});
-  if(events.length){root.querySelectorAll('.ahi-event:not(.ahi-x-event)').forEach(e=>e.remove());for(const {e,label} of events){insert(String(e.minute),'SOUTHERN LEAGUE · '+label,e.player,e.off?'ON · '+e.off+' OFF':'Official match incident');count++}}
+  if(events.length){root.querySelectorAll('.ahi-event:not(.ahi-x-event)').forEach(e=>e.remove());for(const {e,label} of events){
+   const kind=label==='GOAL'?'goal':label==='YELLOW CARD'?'yellow':label==='RED CARD'?'red':'sub';
+   const penalty=kind==='goal'&&String(e.eventType||'').includes('PENALTY');
+   const displayLabel=penalty?'PENALTY GOAL':label;
+   const mark=kind==='goal'?'⚽ ':kind==='yellow'?'🟨 ':kind==='red'?'🟥 ':'⇅ ';
+   const score=e.score&&Number.isInteger(e.score.home)&&Number.isInteger(e.score.away)?'Score · '+e.score.home+'–'+e.score.away:'Official match incident';
+   insert(e.minuteLabel||String(e.minute),'SOUTHERN LEAGUE · '+mark+displayLabel,e.player,kind==='goal'?score:'Official match incident','',{kind,penalty,team:archiveTeam(e,j),off:e.off||e.playerOff});count++;
+  }}
  }
  const p=manual.status==='fulfilled'?manual.value:null;let manualCount=0;
  if(p?.date===f.date&&p.schema==='tivvy.manual-facebook.v1'&&Array.isArray(p.posts)){
