@@ -2467,12 +2467,521 @@
       "officialReportUrl": "",
       "upcoming": false,
       "detailsLevel": "verified-teamsheet",
-      "notes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Aaron Wellington booked 49'. Four named substitutes used; fifth slot N/A. Two substitutions at 65' verified, individual pairings not established. Opponent incidents not supplied.",
+      "notes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Both starting XIs and four named substitutes per side verified; fifth slots N/A. Tiverton 65' substitutions: Corey Koerner and Jack Kennell off, Finn Roberts and Toby Stephens on; exact individual pairings unconfirmed.",
       "attendance": 250,
       "attendanceSource": "Southern League match sheet screenshot supplied by club editor",
-      "verificationNotes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Aaron Wellington booked 49'. Four named substitutes used; fifth slot N/A. Two substitutions at 65' verified, individual pairings not established. Opponent incidents not supplied.",
+      "verificationNotes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Both starting XIs and four named substitutes per side verified; fifth slots N/A. Tiverton 65' substitutions: Corey Koerner and Jack Kennell off, Finn Roberts and Toby Stephens on; exact individual pairings unconfirmed.",
       "halfTime": "1-2",
-      "referee": "Matthew Uren"
+      "referee": "Matthew Uren",
+      "opponentStarters": [
+        "Joel Halliday",
+        "Sam Turl",
+        "Rhys Tyler",
+        "Miles Ferguson",
+        "Jowan Partridge",
+        "Zach Rugman",
+        "Marcel Lewis",
+        "Brad Hooper",
+        "Dan Warre",
+        "Joe Shepherd",
+        "Tyger-J Hall"
+      ],
+      "opponentSubs": [
+        "Conor Lynch",
+        "Sal Abubakar",
+        "Tawana Changa",
+        "Jamie Edge"
+      ],
+      "opponentStarterDetails": [
+        {
+          "name": "Joel Halliday",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Sam Turl",
+          "number": 2,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Rhys Tyler",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "89",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Miles Ferguson",
+          "number": 4,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "75"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jowan Partridge",
+          "number": 5,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Zach Rugman",
+          "number": 6,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "87",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "60"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Marcel Lewis",
+          "number": 7,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "78",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Brad Hooper",
+          "number": 8,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Warre",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "73",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "72"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Joe Shepherd",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 1,
+          "goalMinutes": [
+            "51"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "51",
+              "type": "normal"
+            }
+          ]
+        },
+        {
+          "name": "Tyger-J Hall",
+          "number": 11,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 3,
+          "goalMinutes": [
+            "29",
+            "37",
+            "77"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "29",
+              "type": "normal"
+            },
+            {
+              "minute": "37",
+              "type": "normal"
+            },
+            {
+              "minute": "77",
+              "type": "normal"
+            }
+          ]
+        }
+      ],
+      "opponentSubDetails": [
+        {
+          "name": "Conor Lynch",
+          "number": 12,
+          "captain": false,
+          "position": null,
+          "onMinute": "73",
+          "offMinute": "",
+          "goalCount": 1,
+          "goalMinutes": [
+            "85"
+          ],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "85",
+              "type": "normal"
+            }
+          ]
+        },
+        {
+          "name": "Sal Abubakar",
+          "number": 14,
+          "captain": false,
+          "position": null,
+          "onMinute": "78",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Tawana Changa",
+          "number": 15,
+          "captain": false,
+          "position": null,
+          "onMinute": "89",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jamie Edge",
+          "number": 16,
+          "captain": false,
+          "position": null,
+          "onMinute": "87",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "opponentScorers": "Tyger-J Hall 29', 37', 77'; Joe Shepherd 51'; Conor Lynch 85'",
+      "opponentLineupSource": "Official Southern League line-up screenshots supplied by club editor, 5 December 2026.",
+      "verifiedSubstitutionGroups": [
+        {
+          "minute": 65,
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "playersOff": [
+            "Corey Koerner",
+            "Jack Kennell"
+          ],
+          "playersOn": [
+            "Finn Roberts",
+            "Toby Stephens"
+          ],
+          "pairingsVerified": false
+        }
+      ],
+      "officialIncidents": [
+        {
+          "eventType": "GOAL",
+          "minute": 22,
+          "player": "Louis Jagger Cane",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 29,
+          "player": "Tyger-J Hall",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 37,
+          "player": "Tyger-J Hall",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 49,
+          "player": "Aaron Wellington",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 51,
+          "player": "Joe Shepherd",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 60,
+          "player": "Zach Rugman",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 65,
+          "player": "Finn Roberts",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 65,
+          "player": "Toby Stephens",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 72,
+          "player": "Dan Warre",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 73,
+          "player": "Conor Lynch",
+          "playerOff": "Dan Warre",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 75,
+          "player": "Miles Ferguson",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 77,
+          "player": "Tyger-J Hall",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 4
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 78,
+          "player": "Sal Abubakar",
+          "playerOff": "Marcel Lewis",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 4
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 80,
+          "player": "Aiden Horne",
+          "playerOff": "Evander Grubb",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 4
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 81,
+          "player": "Ryan Keates",
+          "playerOff": "Aaron Wellington",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 4
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 85,
+          "player": "Conor Lynch",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 5
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 87,
+          "player": "Jamie Edge",
+          "playerOff": "Zach Rugman",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 5
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 89,
+          "player": "Tawana Changa",
+          "playerOff": "Rhys Tyler",
+          "teamId": "6a0adf9eda5d0d0847a02417",
+          "score": {
+            "home": 1,
+            "away": 5
+          }
+        },
+        {
+          "eventType": "GOAL_FROM_PENALTY",
+          "minute": 94,
+          "player": "Louis Jagger Cane",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "minuteLabel": "90+4"
+        }
+      ],
+      "officialIncidentsSource": "Official Southern League line-up screenshots supplied by club editor, 5 December 2026."
     }
   ],
   "verifiedCards": {
