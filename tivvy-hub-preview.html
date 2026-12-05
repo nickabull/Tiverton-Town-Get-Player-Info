@@ -528,7 +528,11 @@ body.home-summary .latest-result .row{grid-template-columns:94px minmax(150px,1f
 .ahi-card .ahi-team{display:block;font-size:13px;font-weight:700;color:#d2d5da;margin:3px 0 8px}
 .ahi-card .ahi-on{color:#65db9c;font-weight:700}.ahi-card .ahi-off{color:#ff7078;font-weight:700}
 .ahi-card .ahi-goal-player{color:#72baff}.ahi-card .ahi-booked{color:#ffe75c}.ahi-card .ahi-dismissed{color:#ff7078}.ahi-card .ahi-penalty{color:#ff82c8}
-.ahi-card.ahi-official-goal{border-left-color:#72baff}.ahi-card.ahi-official-yellow{border-left-color:#ffe75c}.ahi-card.ahi-official-red{border-left-color:#ff7078}.ahi-card.ahi-official-sub{border-left-color:#65db9c}.ahi-card.ahi-official-penalty{border-left-color:#ff82c8}
+.ahi-card.ahi-source-sl{border-left-color:#65db9c}.ahi-card.ahi-source-sl .ahi-feed{color:#65db9c}
+.ahi-card.ahi-source-fb{border-left-color:#72baff}.ahi-card.ahi-source-fb .ahi-feed{color:#72baff}
+.ahi-card .ahi-incident{font-size:13px;font-weight:700;line-height:1.3;margin-top:3px}
+.ahi-card .ahi-incident.ahi-goal{color:#72baff}.ahi-card .ahi-incident.ahi-sub{color:#65db9c}.ahi-card .ahi-incident.ahi-yellow{color:#ffe75c}.ahi-card .ahi-incident.ahi-red{color:#ff7078}.ahi-card .ahi-incident.ahi-penalty{color:#ff82c8}
+.ahi-card.ahi-source-sl .ahi-on,.ahi-card.ahi-source-sl .ahi-off{margin:3px 0}.ahi-card.ahi-source-sl p{margin:6px 0 3px}
 .ahi-card strong{display:block;font-size:17px;overflow-wrap:anywhere}.ahi-card small{display:block;color:#ccc;font-size:13px}
 .ahi-note{font-size:12px;color:#bbb}
 @media(max-width:700px){.inline-match-panel .share-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.inline-match-panel .share-actions>*{font-size:16px!important}.ahi-teams{gap:7px}.ahi-teams strong{font-size:15px}.ahi-teams img{width:37px;height:37px}}
@@ -1165,7 +1169,7 @@ function archivePanelMarkup(f,m){
  }
  incidents.sort((a,b)=>archiveMinute(b.minute)-archiveMinute(a.minute));
  const labels={goal:'⚽ GOAL',yellow:'🟨 YELLOW CARD',red:'🟥 RED CARD',sub:'⇅ SUBSTITUTION'};
- const timeline=incidents.length?incidents.map(x=>'<div class="ahi-event" data-minute="'+esc(archiveMinute(x.minute))+'"><span class="ahi-minute">'+esc(x.minute)+"'"+'</span><div class="ahi-card"><div class="ahi-kind ahi-'+x.type+'">'+labels[x.type]+'</div><strong>'+esc(x.name)+'</strong><small>'+esc(x.club)+' · '+esc(x.description)+'</small></div></div>').join(''):'<p class="ahi-empty">Checking archived incidents…</p>';
+ const timeline=incidents.length?incidents.map(x=>'<div class="ahi-event" data-minute="'+esc(archiveMinute(x.minute))+'"><span class="ahi-minute">'+esc(x.minute)+"'"+'</span><div class="ahi-card ahi-source-sl"><div class="ahi-kind ahi-feed">SOUTHERN LEAGUE · OFFICIAL DATA</div><div class="ahi-incident ahi-'+x.type+'">'+labels[x.type]+'</div><strong>'+esc(x.name)+'</strong><small>'+esc(x.club)+' · '+esc(x.description)+'</small></div></div>').join(''):'<p class="ahi-empty">Checking archived incidents…</p>';
  return '<section id="as-it-happened-panel" class="as-it-happened-panel" hidden><div class="ahi-head"><h3>AS IT HAPPENED</h3><span>FULL TIME · LATEST FIRST</span></div><div class="ahi-teams"><img src="tiverton-town-logo.png" alt="Tiverton Town crest"><strong>'+esc(f.homeAway==='H'?'Tiverton Town':f.opposition)+'</strong><span class="ahi-final">'+esc(String(f.result||'').replace(/^[WDL]\s+/,'').replace('-','–'))+'</span><strong>'+esc(f.homeAway==='H'?f.opposition:'Tiverton Town')+'</strong>'+(crest(f.opposition)?'<img src="'+esc(crest(f.opposition))+'" alt="'+esc(f.opposition)+' crest">':'')+'</div><div class="ahi-timeline">'+timeline+'</div><div class="ahi-x-status" role="status" aria-live="polite">Club commentary will be checked when this archive opens.</div><p class="ahi-note">Verified match-record incidents. Older match commentary may be incomplete; no unverified posts are shown.</p></section>';
 }
 
@@ -1181,17 +1185,18 @@ async function mergeRetainedArchive(f,root){
   const title=document.createElement('strong');title.textContent=name;
   const text=document.createElement('p');text.style.whiteSpace='pre-wrap';text.textContent=body;
   if(incident){
-   const kind=incident.kind;card.classList.add('ahi-official-'+kind);heading.classList.add('ahi-'+kind);
+   const kind=incident.kind;card.classList.add('ahi-source-sl');heading.classList.add('ahi-feed');heading.textContent='SOUTHERN LEAGUE · OFFICIAL DATA';
+   const eventLabel=document.createElement('div');eventLabel.className='ahi-incident ahi-'+(incident.penalty?'penalty':kind);eventLabel.textContent=label.replace(/^SOUTHERN LEAGUE · /,'');
    const team=document.createElement('span');team.className='ahi-team';team.textContent=incident.team;
    title.textContent=archiveName(name);
    if(kind==='sub'){
     title.classList.add('ahi-on');title.textContent='▲ ON · '+archiveName(name);
     text.className=incident.off?'ahi-off':'';text.textContent=incident.off?'▼ OFF · '+archiveName(incident.off):'Outgoing player not individually confirmed';
-   }else if(kind==='goal'){title.classList.add('ahi-goal-player');if(incident.penalty){card.classList.add('ahi-official-penalty');heading.classList.add('ahi-penalty');title.classList.add('ahi-penalty')}}
+   }else if(kind==='goal'){title.classList.add('ahi-goal-player');if(incident.penalty){title.classList.add('ahi-penalty')}}
    else if(kind==='yellow'){title.classList.add('ahi-booked');}
    else if(kind==='red'){title.classList.add('ahi-dismissed');}
-   card.append(heading,team,title,text);
-  }else{card.append(heading,title,text)}
+   card.append(heading,team,eventLabel,title,text);
+  }else{card.classList.add('ahi-source-fb');heading.classList.add('ahi-feed');heading.textContent='FACEBOOK · MANUAL CLUB COMMENTARY';card.append(heading,title,text)}
   if(stamp){const date=document.createElement('small');date.textContent=new Date(stamp).toLocaleString('en-GB',{timeZone:'Europe/London'});card.append(date)}
   row.append(time,card);const older=[...root.querySelectorAll('.ahi-event')].find(e=>Number(e.dataset.minute)<Number(row.dataset.minute));if(older)root.insertBefore(row,older);else root.append(row);
  };
