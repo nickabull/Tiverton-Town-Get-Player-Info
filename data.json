@@ -6485,7 +6485,7 @@
       "detailsLevel": "verified-teamsheet",
       "notes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Both starting XIs and four named substitutes per side verified; fifth slots N/A. Tiverton 65' substitutions: Corey Koerner and Jack Kennell off, Finn Roberts and Toby Stephens on; exact individual pairings unconfirmed.",
       "attendance": 250,
-      "attendanceSource": "Southern League match sheet screenshot supplied by club editor",
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
       "verificationNotes": "Official Southern League match sheet screenshots supplied by club editor on 5 Dec 2026. FT 2-5, HT 1-2, attendance 250, referee Matthew Uren. Both starting XIs and four named substitutes per side verified; fifth slots N/A. Tiverton 65' substitutions: Corey Koerner and Jack Kennell off, Finn Roberts and Toby Stephens on; exact individual pairings unconfirmed.",
       "halfTime": "1-2",
       "referee": "Matthew Uren",
@@ -6997,7 +6997,9 @@
           "minuteLabel": "90+4"
         }
       ],
-      "officialIncidentsSource": "Official Southern League line-up screenshots supplied by club editor, 5 December 2026."
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
+      "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
+      "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565"
     }
   ],
   "updated": "2026-12-05 17:48:00 UTC",
