@@ -578,6 +578,15 @@ body.home-summary .latest-result .row{grid-template-columns:94px minmax(150px,1f
  .ahi-x-text{font-size:14px;overflow-wrap:break-word;word-break:normal}
  .ahi-x-actions{gap:8px}
 }
+.match-highlights{border-top:3px solid var(--y,#ffda00);margin:22px 0 12px;padding-top:10px}
+.match-highlights h3{margin:0 0 8px;color:var(--y,#ffda00);font:700 24px/1.15 Antonio,Arial,sans-serif}
+.match-highlight-card{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);align-items:center;gap:16px;padding:10px;background:#191818;border:1px solid #57524b;color:#fff;text-decoration:none}
+.match-highlight-card:focus-visible{outline:2px solid #ffda00;outline-offset:3px}
+.match-highlight-thumb{position:relative;display:block;aspect-ratio:16/9;background:#111;overflow:hidden}
+.match-highlight-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.match-highlight-play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:#151515e8;color:#ffda00}
+.match-highlight-label{min-width:0;display:grid;gap:5px}.match-highlight-label strong{font:700 20px/1.2 Antonio,Arial,sans-serif}.match-highlight-label span{color:#ffda00;font-weight:700}.match-highlight-card:hover .match-highlight-label span{text-decoration:underline}
+@media(max-width:500px){.match-highlight-card{grid-template-columns:minmax(0,1fr);gap:9px}.match-highlights h3{font-size:21px}}
 </style></head><body>
 <script src="match-status-shared.js?v=20261027"></script>
 <script>const displayOptions=new URLSearchParams(location.search);if(displayOptions.get('embed')==='1')document.body.classList.add('wix-embed');if(displayOptions.get('view')==='home')document.body.classList.add('home-summary','wix-embed');</script>
@@ -1287,6 +1296,19 @@ function bindMatchSharing(f){
 }
 function syncMatchURL(id){const url=new URL(location.href);if(id){url.searchParams.set('match',id);url.searchParams.delete('player')}else url.searchParams.delete('match');history.replaceState(null,'',url)}
 let openInlineMatch=null;
+function matchHighlightsMarkup(f){
+  if(f.id!=='2c8463e6-87e5-44a1-bfd5-7adbb51721ef'||f.date!=='2026-11-23'||f.homeAway!=='A'||club(f.opposition)!=='swindonsupermarine')return '';
+  return `<section class="match-highlights" aria-label="Match highlights">
+    <h3>MATCH HIGHLIGHTS</h3>
+    <a class="match-highlight-card" href="https://www.youtube.com/watch?v=H2CYExji48k" target="_blank" rel="noopener noreferrer">
+      <span class="match-highlight-thumb" aria-hidden="true">
+        <img src="https://i.ytimg.com/vi/H2CYExji48k/maxresdefault.jpg" width="1280" height="720" loading="lazy" alt="" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/H2CYExji48k/hqdefault.jpg';">
+        <span class="match-highlight-play">▶</span>
+      </span>
+      <span class="match-highlight-label"><strong>Small Monday Margins</strong><span>Watch highlights on YouTube ↗</span></span>
+    </a>
+  </section>`;
+}
 function openMatch(id,showArchive=false){const f=fixtures.find(x=>x.id===id);if(!f)return;const m=matchFor(f),r=String(f.result||''),score=matchScore(f);let line;if(score){const home=f.homeAway==='H'?'TIVERTON TOWN':f.opposition,away=f.homeAway==='H'?f.opposition:'TIVERTON TOWN';const a=score.homeGoals,b=score.awayGoals;line=esc(home)+' '+(f.homeAway==='H'?'<span class="tivvy">'+a+'</span>':esc(a))+' – '+(f.homeAway==='A'?'<span class="tivvy">'+b+'</span>':esc(b))+' '+esc(away)+(score.outcome==='ABD'?' (abandoned)':'')}else line=esc(f.opposition)+' · '+esc(r||'Fixture');
 let parts='<div class="crestline"><img src="tiverton-town-logo.png" alt="Tiverton crest">'+(crest(f.opposition)?'<img src="'+esc(crest(f.opposition))+'" alt="'+esc(f.opposition)+' crest">':'')+'</div><div class="meta">'+esc(date(f.date))+' · '+(f.homeAway==='H'?'HOME':'AWAY')+' · '+esc(competitionLabel(f.competition))+(f.kickOff?' · '+esc(f.kickOff):'')+'</div><div class="scoreline">'+line+'</div>';
 parts+='<div class="match-detail-columns"><div class="match-detail-left">';
@@ -1319,7 +1341,7 @@ const count=Number(m?.attendance);
 const attendance=Number.isInteger(count)&&count>0?'<p class="match-attendance"><strong>Attendance: '+count.toLocaleString('en-GB')+'</strong>'+(/^https:\/\/www\.southern-football-league\.co\.uk\/match\/[a-f0-9]+$/.test(m.attendanceSource||'')?'<a href="'+esc(m.attendanceSource)+'" target="_blank" rel="noopener">Official match record ↗</a>':'')+'</p>':'';
 parts=parts.slice(0,scoreEnd)+'<div id="match-inspection" data-fixture="'+esc(f.id)+'">'+inspectionMarkup(f)+'</div>'+attendance+parts.slice(scoreEnd);
 closeMatch();syncMatchURL(f.id);
-parts+=swindonMatchPhotos(f)+'<div id="viv-match-photos" data-fixture="'+esc(f.id)+'"></div>'+sharingMarkup(f)+(isArchivedResult(f)?archivePanelMarkup(f,m):'');const sourceButton=document.activeElement?.closest('button[data-id],button[data-archive-id]')||document.querySelector('button[data-id="'+id+'"]');
+parts+=matchHighlightsMarkup(f)+swindonMatchPhotos(f)+'<div id="viv-match-photos" data-fixture="'+esc(f.id)+'"></div>'+sharingMarkup(f)+(isArchivedResult(f)?archivePanelMarkup(f,m):'');const sourceButton=document.activeElement?.closest('button[data-id],button[data-archive-id]')||document.querySelector('button[data-id="'+id+'"]');
 const fixtureRow=sourceButton?.closest('.row, .tivvy-glance-item');
 /* The latest-five cards are one grid: insert the detail after the whole grid, not inside it. */
 const insertionAnchor=fixtureRow?.classList.contains('tivvy-glance-item')?fixtureRow.closest('.tivvy-glance-list'):fixtureRow;
