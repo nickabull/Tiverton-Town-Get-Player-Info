@@ -86,6 +86,10 @@ jobs:
         shell: pwsh
         run: python ./generate_excel.py
 
+      - name: Check verified league scorers before publishing
+        shell: pwsh
+        run: python ./validate_published_player_goals.py
+
       - name: Prepare website
         shell: pwsh
         run: |

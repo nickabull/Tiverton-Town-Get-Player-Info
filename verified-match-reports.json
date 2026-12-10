@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-05",
-  "note": "Verified match details are reapplied after automated scraping so substitutions and lineups are not lost.",
+  "checkedAt": "2026-12-10",
+  "note": "Verified match details are reapplied after automated scraping so goals, substitutions and lineups are not lost.",
   "reportUrls": {
     "2026-10-10": "https://www.tivertontownfc.uk/post/four-goals-four-unbeaten-for-the-yellows",
     "2026-10-13": "https://www.tivertontownfc.uk/post/five-hour-round-trip-ends-in-defeat",
@@ -2984,6 +2984,803 @@
       "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
       "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
       "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565"
+    },
+    {
+      "date": "2026-10-24",
+      "venue": "A",
+      "opponent": "Larkhall Athletic",
+      "opponentLogoUrl": "",
+      "result": "3-1",
+      "goalscorers": "Josh Bissett 2', 28', 64' (pen)",
+      "starters": [
+        "Louis Smith",
+        "Mason Winter",
+        "Louie Slough",
+        "Matt Wood",
+        "Josh Bissett",
+        "Asa Hall",
+        "Owen Howe",
+        "Jacob Wellington",
+        "Finn Roberts",
+        "Jack Kennell",
+        "Aaron Wellington"
+      ],
+      "subs": [
+        "Tobias Alsop",
+        "Louis Jagger Cane",
+        "Toby Stephens",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Mason Winter",
+          "number": 2,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louie Slough",
+          "number": 4,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Matt Wood",
+          "number": 5,
+          "captain": true,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Josh Bissett",
+          "number": 7,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "81",
+          "goalCount": 3,
+          "goalMinutes": [
+            "2",
+            "28",
+            "64"
+          ],
+          "sub": false,
+          "used": true,
+          "penaltyMinutes": [
+            "64"
+          ],
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "2",
+              "type": "normal"
+            },
+            {
+              "minute": "28",
+              "type": "normal"
+            },
+            {
+              "minute": "64",
+              "type": "penalty"
+            }
+          ]
+        },
+        {
+          "name": "Asa Hall",
+          "number": 8,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Owen Howe",
+          "number": 9,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "78",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Finn Roberts",
+          "number": 12,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "90",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jack Kennell",
+          "number": 14,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Tobias Alsop",
+          "number": 3,
+          "captain": false,
+          "onMinute": "90",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "onMinute": "81",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Toby Stephens",
+          "number": 15,
+          "captain": false,
+          "onMinute": "78",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aiden Horne",
+          "number": 17,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Mason Winter",
+        "Louie Slough",
+        "Matt Wood",
+        "Josh Bissett",
+        "Asa Hall",
+        "Owen Howe",
+        "Jacob Wellington",
+        "Finn Roberts",
+        "Jack Kennell",
+        "Aaron Wellington",
+        "Tobias Alsop",
+        "Louis Jagger Cane",
+        "Toby Stephens",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "squadUrl": "",
+      "fwpUrl": "",
+      "officialReportUrl": "https://www.tivertontownfc.uk/post/josh-does-the-biss-ness",
+      "upcoming": false,
+      "attendance": 155,
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f4401",
+      "penalties": [
+        {
+          "player": "Josh Bissett",
+          "minute": "64",
+          "outcome": "scored"
+        }
+      ],
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1bf6ce9ef452b61f4401",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f4401"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "venue": "H",
+      "opponent": "Bishops Cleeve",
+      "opponentLogoUrl": "",
+      "result": "3-1",
+      "goalscorers": "Louis Jagger Cane 16', 35'; Dan Koita 40'",
+      "starters": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Josh Bissett",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Toby Stephens",
+        "Aaron Wellington"
+      ],
+      "subs": [
+        "Jacob Wellington",
+        "Finn Roberts",
+        "Evander Grubb",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Mason Winter",
+          "number": 2,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Corey Koerner",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "81",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "26"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louie Slough",
+          "number": 4,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Matt Wood",
+          "number": 5,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Josh Bissett",
+          "number": 7,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "55",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Asa Hall",
+          "number": 8,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Koita",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "90+2",
+          "goalCount": 1,
+          "goalMinutes": [
+            "40"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "40",
+              "type": "normal"
+            }
+          ]
+        },
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "75",
+          "goalCount": 2,
+          "goalMinutes": [
+            "16",
+            "35"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "16",
+              "type": "normal"
+            },
+            {
+              "minute": "35",
+              "type": "normal"
+            }
+          ]
+        },
+        {
+          "name": "Toby Stephens",
+          "number": 15,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "88",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": false,
+          "position": null,
+          "onMinute": "75",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Finn Roberts",
+          "number": 12,
+          "captain": false,
+          "position": null,
+          "onMinute": "81",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Evander Grubb",
+          "number": 14,
+          "captain": false,
+          "position": null,
+          "onMinute": "55",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aiden Horne",
+          "number": 17,
+          "captain": false,
+          "position": null,
+          "onMinute": "90+2",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "position": null,
+          "onMinute": "88",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Matt Wood",
+        "Josh Bissett",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Toby Stephens",
+        "Aaron Wellington",
+        "Jacob Wellington",
+        "Finn Roberts",
+        "Evander Grubb",
+        "Aiden Horne",
+        "Ryan Keates"
+      ],
+      "squadUrl": "",
+      "fwpUrl": "",
+      "officialReportUrl": "",
+      "upcoming": false,
+      "attendance": 194,
+      "attendanceSource": "Official Southern League match sheet supplied 14 Nov 2026",
+      "notes": "HT 3-1, FT 3-1. Bishops Cleeve scorer Jake Lee 26'. Tiverton yellow card Corey Koerner 26'.",
+      "verificationNotes": "Verified from official match-sheet and score screenshots provided 14 Nov 2026. 3-1 final; goal scorers Cane 16',35' and Koita 40'.",
+      "officialIncidents": [
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 9,
+          "player": "Ben Mclean",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 16,
+          "player": "Louis Jagger Cane",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 26,
+          "player": "Jake Lee",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 26,
+          "player": "Corey Hayden Koerner",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 35,
+          "player": "Louis Jagger Cane",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 38,
+          "player": "Harris Feltham",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 40,
+          "player": "Dan Koita",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 46,
+          "player": "Adulai Sambu",
+          "playerOff": "Devanti Mcinerney",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 55,
+          "player": "Evander Marvin Grubb",
+          "playerOff": "Joshua William Bissett",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 66,
+          "player": "Jamal Lawrence",
+          "playerOff": "Ross Langworthy",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 71,
+          "player": "Will Turner",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 73,
+          "player": "Zack Kotwica",
+          "playerOff": "Harris Feltham",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 75,
+          "player": "Jacob Robert Wellington",
+          "playerOff": "Louis Jagger Cane",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 80,
+          "player": "Jamal Lawrence",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02464",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 81,
+          "player": "Finn Roberts",
+          "playerOff": "Corey Hayden Koerner",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 88,
+          "player": "Ryan Richard Keates",
+          "playerOff": "Toby Stephens",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 92,
+          "player": "Aiden Lee Horne",
+          "playerOff": "Dan Koita",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        }
+      ],
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44e0",
+      "officialIncidentAudit": {
+        "run": 46434297806,
+        "matchId": "6a5a1cc3ce9ef452b61f44e0",
+        "source": "https://www.southern-football-league.co.uk/match/6a5a1cc3ce9ef452b61f44e0"
+      }
     }
   ],
   "verifiedCards": {
