@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tiverton Town FC | Match Centre</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Antonio:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--y:#ffd800;--ink:#252323;--red:#ef3340}*{box-sizing:border-box}body{margin:0;background:var(--y);color:#171717;font:15px/1.45 Arial,Helvetica,sans-serif}
 header,main,footer{max-width:1180px;margin:auto;padding:18px 18px}header{display:flex;align-items:center;gap:17px;padding-top:24px;padding-bottom:18px;border-bottom:3px solid #161616}
@@ -587,10 +587,45 @@ body.home-summary .latest-result .row{grid-template-columns:94px minmax(150px,1f
 .match-highlight-play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:#151515e8;color:#ffda00}
 .match-highlight-label{min-width:0;display:grid;gap:5px}.match-highlight-label strong{font:700 20px/1.2 Antonio,Arial,sans-serif}.match-highlight-label span{color:#ffda00;font-weight:700}.match-highlight-card:hover .match-highlight-label span{text-decoration:underline}
 @media(max-width:500px){.match-highlight-card{grid-template-columns:minmax(0,1fr);gap:9px}.match-highlights h3{font-size:21px}}
+
+/* Shared Tivvy widget masthead. Scoped to the primary title, not panels or controls. */
+body > header.tivvy-widget-title {
+  background:#17191c;
+  color:#fff;
+  border:0;
+  border-bottom:3px solid #ffd800;
+  padding:14px 18px;
+  gap:12px;
+}
+body > header.tivvy-widget-title::after {content:none}
+.tivvy-widget-title__copy {min-width:0}
+.tivvy-widget-title h1 {
+  margin:0;
+  color:#ffd800;
+  font:700 38px/1.05 "Antonio","Arial Narrow",Arial,sans-serif;
+  letter-spacing:.15px;
+  overflow-wrap:break-word;
+}
+.tivvy-widget-title h1 em {color:inherit}
+.tivvy-widget-title__subtitle {
+  margin:6px 0 0;
+  color:#fff;
+  font:400 14px/1.35 Arial,Helvetica,sans-serif;
+}
+@media(max-width:650px) {
+  body > header.tivvy-widget-title {padding:12px;gap:9px}
+  .tivvy-widget-title h1 {font-size:28px}
+  .tivvy-widget-title__subtitle {font-size:13px}
+}
+
+.tivvy-widget-title .brand {width:62px;height:62px;flex:none}
+@media(max-width:650px) {
+  .tivvy-widget-title .brand {width:44px;height:44px}
+}
 </style></head><body>
 <script src="match-status-shared.js?v=20261027"></script>
 <script>const displayOptions=new URLSearchParams(location.search);if(displayOptions.get('embed')==='1')document.body.classList.add('wix-embed');if(displayOptions.get('view')==='home')document.body.classList.add('home-summary','wix-embed');</script>
-<header><img class="brand" src="tiverton-town-logo.png" alt="Tiverton Town badge"><div><h1>Tivvy Match Centre</h1><p>Fixtures, Results, Tables &amp; Player Stats</p></div></header>
+<header class="tivvy-widget-title"><img class="brand" src="tiverton-town-logo.png" alt="Tiverton Town badge"><div class="tivvy-widget-title__copy"><h1>Tivvy Match Centre</h1><p class="tivvy-widget-title__subtitle">Fixtures, Results, Tables &amp; Player Stats</p></div></header>
 <nav class="hub-nav" aria-label="Tivvy sections">
   <button type="button" class="hub-tab active" data-section="fixtures" aria-pressed="true">Fixtures &amp; Results</button>
   <button type="button" class="hub-tab" data-section="league" aria-pressed="false">League Table</button>
