@@ -7000,9 +7000,415 @@
       "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
       "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565",
       "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4565"
+    },
+    {
+      "date": "2026-12-12",
+      "venue": "H",
+      "opponent": "Slimbridge",
+      "opponentLogoUrl": "",
+      "result": "1-0",
+      "goalscorers": "Dan Koita 63'",
+      "starters": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Toby Stephens",
+        "Evander Grubb"
+      ],
+      "subs": [
+        "Josh Bissett",
+        "Finn Roberts",
+        "Owen Howe",
+        "Aaron Wellington",
+        "Ryan Keates"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Mason Winter",
+          "number": 2,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Corey Koerner",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Louie Slough",
+          "number": 4,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Asa Hall",
+          "number": 8,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Koita",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 1,
+          "goalMinutes": [
+            "63"
+          ],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": [
+            {
+              "minute": "63",
+              "type": "normal"
+            }
+          ]
+        },
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "84",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jack Kennell",
+          "number": 14,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "71"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Toby Stephens",
+          "number": 15,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "61",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Evander Grubb",
+          "number": 18,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "75",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "73"
+            }
+          ],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Josh Bissett",
+          "number": 7,
+          "captain": false,
+          "position": null,
+          "onMinute": "61",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Finn Roberts",
+          "number": 12,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Owen Howe",
+          "number": 19,
+          "captain": false,
+          "position": null,
+          "onMinute": "84",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "position": null,
+          "onMinute": "75",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": false,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Mason Winter",
+        "Corey Koerner",
+        "Louie Slough",
+        "Asa Hall",
+        "Dan Koita",
+        "Louis Jagger Cane",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Toby Stephens",
+        "Evander Grubb",
+        "Josh Bissett",
+        "Finn Roberts",
+        "Owen Howe",
+        "Aaron Wellington",
+        "Ryan Keates"
+      ],
+      "squadUrl": "",
+      "fwpUrl": "https://www.footballwebpages.co.uk/match/2026-2027/southern-football-league-division-one-south/tiverton-town/slimbridge/584152",
+      "officialReportUrl": "",
+      "upcoming": false,
+      "detailsLevel": "verified-lineups",
+      "halfTime": "0-0",
+      "referee": "Bailey Walker",
+      "attendance": 230,
+      "attendanceSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4592",
+      "notes": "Southern League Division One South. Half-time 0–0.",
+      "lineupSource": "https://www.footballwebpages.co.uk/match/2026-2027/southern-football-league-division-one-south/tiverton-town/slimbridge/584152",
+      "eventSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4592",
+      "verificationNotes": "Southern League confirms result, half-time and attendance. Team sheet and player events from Football Web Pages.",
+      "officialIncidentsSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4592",
+      "officialIncidents": [
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 56,
+          "player": "Luke William Bence",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02428",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 61,
+          "player": "Joshua William Bissett",
+          "playerOff": "Toby Stephens",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 63,
+          "player": "Dan Koita",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 71,
+          "player": "Jack William Kennell",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 72,
+          "player": "Jacob Thomas Robinson",
+          "playerOff": "Leighton Tom Blacker",
+          "teamId": "6a0adf9eda5d0d0847a02428",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 73,
+          "player": "Evander Marvin Grubb",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 75,
+          "player": "Aaron Wellington",
+          "playerOff": "Evander Marvin Grubb",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 84,
+          "player": "Owen Howe",
+          "playerOff": "Louis Jagger Cane",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 85,
+          "player": "Charlie Richard Mathews",
+          "playerOff": "Jacob Anthony Leo Rodgers",
+          "teamId": "6a0adf9eda5d0d0847a02428",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        }
+      ]
     }
   ],
-  "updated": "2026-12-05 17:48:00 UTC",
+  "updated": "2026-12-12 19:25:00 UTC",
   "source": "https://www.tivvyarchive.co.uk/season.php?year=2026",
   "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c",
   "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c"

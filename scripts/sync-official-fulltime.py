@@ -92,7 +92,7 @@ def fallback_result(date, fixture, completed):
     if len(possible) != 1:
         return None
     import re
-    score = re.fullmatch(r"(\\d+)-(\\d+)", str(possible[0].get("score", "")))
+    score = re.fullmatch(r"(\d+)-(\d+)", str(possible[0].get("score", "")))
     if not score:
         return None
     home, away = map(int, score.groups())
@@ -107,7 +107,9 @@ def fallback_result(date, fixture, completed):
 
 
 def normal(name):
-    return "".join(ch for ch in str(name).lower() if ch.isalnum())
+    key = "".join(ch for ch in str(name).lower() if ch.isalnum())
+    aliases = {"slimbridgeafc": "slimbridge", "swindonsm": "swindonsupermarine", "portlandutd": "portlandunited"}
+    return aliases.get(key, key)
 
 def scorers(record):
     found = []
@@ -180,8 +182,8 @@ def main():
         try:
             match = fetch(date)
         except Exception as exc:
-            print(f"WARN {date}: collector unavailable ({type(exc).__name__}); keeping verified data", file=sys.stderr)
-            continue
+            print(f"WARN {date}: collector unavailable ({type(exc).__name__}); trying completed-results fallback", file=sys.stderr)
+            match = None
         if not match:
             candidates = [f for f in fixtures["fixtures"] if f.get("date") == date and
                           f.get("competition") == "SLD1S" and not f.get("result")]
