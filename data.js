@@ -7091,7 +7091,7 @@ window.TIVVY_DATA = {
           "captain": false,
           "position": null,
           "onMinute": "",
-          "offMinute": "",
+          "offMinute": "90",
           "goalCount": 0,
           "goalMinutes": [],
           "sub": false,
@@ -7263,12 +7263,12 @@ window.TIVVY_DATA = {
           "number": 30,
           "captain": false,
           "position": null,
-          "onMinute": "",
+          "onMinute": "90",
           "offMinute": "",
           "goalCount": 0,
           "goalMinutes": [],
           "sub": true,
-          "used": false,
+          "used": true,
           "cards": [],
           "officialGoalEvents": []
         }
@@ -7303,7 +7303,7 @@ window.TIVVY_DATA = {
       "notes": "Southern League Division One South. Half-time 0–0.",
       "lineupSource": "https://www.footballwebpages.co.uk/match/2026-2027/southern-football-league-division-one-south/tiverton-town/slimbridge/584152",
       "eventSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4592",
-      "verificationNotes": "Southern League confirms result, half-time and attendance. Team sheet and player events from Football Web Pages.",
+      "verificationNotes": "Southern League confirms result, half-time and attendance. Team sheet and player events from Football Web Pages. Club eyewitness correction: Ryan Keates replaced Asa Hall at 90 minutes.",
       "officialIncidentsSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1d2ace9ef452b61f4592",
       "officialIncidents": [
         {
