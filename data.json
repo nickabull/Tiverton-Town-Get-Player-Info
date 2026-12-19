@@ -7406,9 +7406,219 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "venue": "A",
+      "opponent": "Bristol Manor Farm",
+      "opponentLogoUrl": "",
+      "result": "2-3",
+      "goalscorers": "Louis Jagger Cane 45', Owen Howe 63'",
+      "starters": [],
+      "subs": [],
+      "starterDetails": [],
+      "subDetails": [],
+      "players": [],
+      "squadUrl": "",
+      "fwpUrl": "",
+      "officialReportUrl": "",
+      "upcoming": false,
+      "detailsLevel": "result-and-incidents-only",
+      "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f45b5",
+      "notes": "Automatically imported verified final result. Starting XI/unused substitutes require a separate verified lineup source.",
+      "officialIncidents": [
+        {
+          "eventType": "GOAL",
+          "minute": 9,
+          "player": "Harlee Emanuel Vozza",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 19,
+          "player": "Jacob Everton Hodgson",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 27,
+          "player": "Pawel Kalkowski",
+          "playerOff": "Harlee Emanuel Vozza",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 29,
+          "player": "Jacob Everton Hodgson",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 2,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 33,
+          "player": "Aaron Wellington",
+          "playerOff": "Joshua William Bissett",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 2,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 45,
+          "player": "Louis Jagger Cane",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 55,
+          "player": "Louis Smith",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "GOAL_FROM_PENALTY",
+          "minute": 56,
+          "player": "Bailey Croome",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 61,
+          "player": "Lewis Mark Saunders",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 62,
+          "player": "Owen Howe",
+          "playerOff": "Toby Stephens",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 63,
+          "player": "Owen Howe",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 69,
+          "player": "Ryan Richard Keates",
+          "playerOff": "Mason Winter",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 74,
+          "player": "Spike Ollie Weaver",
+          "playerOff": "Tom Chaplin",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 79,
+          "player": "Owen Howe",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 84,
+          "player": "Finn Roberts",
+          "playerOff": "Corey Hayden Koerner",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 86,
+          "player": "Ben Clark",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 91,
+          "player": "Ryan John Anthony Cainey",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0241e",
+          "score": {
+            "home": 3,
+            "away": 2
+          }
+        }
+      ],
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f45b5"
     }
   ],
-  "updated": "2026-12-12 19:25:00 UTC",
+  "updated": "2026-12-19T18:45:55.108765+00:00",
   "source": "https://www.tivvyarchive.co.uk/season.php?year=2026",
   "lineupSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c",
   "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1bf6ce9ef452b61f445c"

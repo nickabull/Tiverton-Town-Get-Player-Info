@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:25:00Z - verified full-time incidents",
+  "updated": "2026-12-19T18:45:55.108135+00:00 - verified full-time import",
   "source": "Tiverton Town FC Wix CMS Import1",
   "fixtures": [
     {
@@ -437,8 +437,8 @@
       "opposition": "BRISTOL MANOR FARM",
       "homeAway": "A",
       "competition": "SLD1S",
-      "result": "",
-      "scorers": "",
+      "result": "L 3-2",
+      "scorers": "Louis Jagger Cane 45', Owen Howe 63'",
       "kickOff": "15:00",
       "notes": ""
     },
