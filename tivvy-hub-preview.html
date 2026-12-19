@@ -1333,7 +1333,8 @@ function syncMatchURL(id){const url=new URL(location.href);if(id){url.searchPara
 let openInlineMatch=null;
 const matchHighlights = Object.freeze([
   {fixtureId:'2c8463e6-87e5-44a1-bfd5-7adbb51721ef', date:'2026-11-23', venue:'A', opponent:'swindonsupermarine', video:'H2CYExji48k', title:'Small Monday Margins'},
-  {fixtureId:'a30055af-e78c-444c-a88a-99aee449acd1', date:'2026-12-05', venue:'H', opponent:'swindonsupermarine', video:'GvTEaIIv3_8', title:'Jagger Cane Brace Not Enough'}
+  {fixtureId:'a30055af-e78c-444c-a88a-99aee449acd1', date:'2026-12-05', venue:'H', opponent:'swindonsupermarine', video:'GvTEaIIv3_8', title:'Jagger Cane Brace Not Enough'},
+  {fixtureId:'2bddc3b8-5ca2-416f-a348-90f4602b6b32', date:'2026-12-12', venue:'H', opponent:'slimbridge', video:'hPbbl5NPgLE', title:'Koita Settles It'}
 ]);
 function matchHighlightsMarkup(f){
   const highlight=matchHighlights.find(h=>h.fixtureId===f.id&&h.date===f.date&&h.venue===f.homeAway&&h.opponent===club(f.opposition));
