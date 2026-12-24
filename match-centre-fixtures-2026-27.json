@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:45:55.108135+00:00 - verified full-time import",
+  "updated": "2026-12-24 - Bideford league rearrangement verified with Southern League",
   "source": "Tiverton Town FC Wix CMS Import1",
   "fixtures": [
     {
@@ -297,7 +297,7 @@
       "result": "P-P",
       "scorers": "",
       "kickOff": "",
-      "notes": "Postponed league fixture originally scheduled for 20 Oct 2026; rearranged for 17 Nov 2026, now postponed again. New date TBC."
+      "notes": "Postponed league fixture originally scheduled for 20 Oct 2026; rearranged for 17 Nov 2026, postponed again. Now rearranged to Tue 12 Jan 2027 at 19:30 (home)."
     },
     {
       "id": "f058de95-5569-4672-a981-57cd0fe04f46",
@@ -474,6 +474,17 @@
       "scorers": "",
       "kickOff": "15:00",
       "notes": ""
+    },
+    {
+      "id": "bideford-rearranged-20270112",
+      "date": "2027-01-12",
+      "opposition": "BIDEFORD AFC",
+      "homeAway": "H",
+      "competition": "SLD1S",
+      "result": "",
+      "scorers": "",
+      "kickOff": "19:30",
+      "notes": "Rearranged league fixture originally scheduled for 20 Oct 2026, postponed again on 17 Nov 2026; Southern League fixture 6a5a1b97ce9ef452b61f43ea."
     },
     {
       "id": "b150dc99-82ee-4cbe-9245-d9647395600f",
