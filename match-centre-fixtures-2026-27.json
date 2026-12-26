@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 - Bideford league rearrangement verified with Southern League",
+  "updated": "2026-12-26 - Willand result and scorers verified with Southern League",
   "source": "Tiverton Town FC Wix CMS Import1",
   "fixtures": [
     {
@@ -448,8 +448,8 @@
       "opposition": "WILLAND ROVERS",
       "homeAway": "H",
       "competition": "SLD1S",
-      "result": "",
-      "scorers": "",
+      "result": "W 3-2",
+      "scorers": "Dan Koita 11', 90', Owen Howe 50' (pen)",
       "kickOff": "12:00",
       "notes": ""
     },
