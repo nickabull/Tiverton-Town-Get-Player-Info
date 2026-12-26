@@ -1267,17 +1267,30 @@ async function mergeRetainedArchive(f,root){
  const empty=root.querySelector('.ahi-empty');if(empty){if(count||root.querySelector('.ahi-event:not(.ahi-x-event)'))empty.remove();else empty.textContent='No verified minute-by-minute incidents available.'}
  return {count,manualCount};
 }
+// Retained official club post: exact fixture, source, timestamp and original text.
+const retainedClubFinalPosts = Object.freeze({
+ '25b2f50e-8888-4851-8ee0-f03c7050cb2d': Object.freeze({"id":"2136824785992626611","createdAt":"2026-12-26T14:01:43.000Z","text":"Full time here at an absolute soaking Slee Blackwell Solicitors Stadium and we are VICTORIOUS!!!!\n\nBoxing Day Derby. 3 Red Cards. 5 goals. Koita last minute derby day winner AGAIN. Definition of Box Office 🍿\n\nWhat an absolute cracking game! 💛 https://t.co/29qQtCqZLI","media":[{"type":"photo","url":"https://pbs.twimg.com/media/HaeGL9-WUAET6pd.jpg","alt":""},{"type":"video","url":"https://pbs.twimg.com/amplify_video_thumb/2136824225591599104/img/RbNAReQP7LlYyC-2.jpg","alt":""}],"url":"https://x.com/tivertontownfc/status/2136824785992626611"})
+});
+function retainedClubFinal(f){
+ const p=retainedClubFinalPosts[f.id];
+ return p&&f.date==='2026-12-26'&&f.homeAway==='H'&&club(f.opposition)===club('Willand Rovers')&&String(f.result).replace(/\s/g,'')==='W3-2'?p:null;
+}
+function isArchiveFullTime(p){return /^\s*(?:full[\s-]*time|ft)\b/i.test(String(p.text||'').normalize('NFKC'))}
 async function loadArchivedClubPosts(f){
  const panel=openInlineMatch?.querySelector('#as-it-happened-panel'),root=panel?.querySelector('.ahi-timeline'),notice=panel?.querySelector('.ahi-x-status');
  if(!root||!notice||notice.dataset.loaded==='true'||notice.dataset.loading==='true')return;
  notice.dataset.loading='true';notice.textContent='Checking Southern League, manual commentary and official Tivvy X archive…';
  const retained=await mergeRetainedArchive(f,root);
  try{
-  const response=await fetch('https://tivvy-live-collector.nickabull.workers.dev/live?date='+encodeURIComponent(f.date),{cache:'no-store'});
-  if(!response.ok)throw Error('Archive unavailable');
-  const saved=await response.json();
+  const archivedFinal=retainedClubFinal(f);
+  let saved=null;
+  try{
+   const response=await fetch('https://tivvy-live-collector.nickabull.workers.dev/live?date='+encodeURIComponent(f.date),{cache:'no-store'});
+   if(!response.ok)throw Error('Archive unavailable');
+   saved=await response.json();
+  }catch(e){if(!archivedFinal)throw e}
   if(!panel.isConnected)return;
-  const posts=(saved?.x?.state==='ok'&&Array.isArray(saved.x.posts)?saved.x.posts:[]).filter(p=>
+  const posts=[...(archivedFinal?[archivedFinal]:[]),...(saved?.x?.state==='ok'&&Array.isArray(saved.x.posts)?saved.x.posts:[])].filter(p=>
    p&&String(p.createdAt||'').startsWith(f.date)&&typeof p.text==='string'&&
    String(p.url||'').startsWith('https://x.com/tivertontownfc/status/')&&
    /^[0-9]+$/.test(String(p.url).split('/').at(-1)));
@@ -1285,21 +1298,27 @@ async function loadArchivedClubPosts(f){
   const used=new Set();
   for(const p of posts){
    if(used.has(p.id))continue;used.add(p.id);
-   const m=p.text.trim().match(/^(\d{1,3})\s*['’′”“]/),minute=m?Number(m[1]):-1;
+   const fullTime=Boolean(f.result)&&isArchiveFullTime(p);
+   const m=p.text.trim().match(/^(\d{1,3})(?:\+(\d+))?\s*['’′”“]/),minute=fullTime?1000:m?Number(m[1])+Number(m[2]||0):-1;
    const row=document.createElement('div');row.className='ahi-event ahi-x-event';row.dataset.minute=String(minute);
-   const time=document.createElement('span');time.className='ahi-minute';time.textContent=minute<0?'𝕏':minute+'′';
+   const time=document.createElement('span');time.className='ahi-minute';time.textContent=fullTime?'FT':minute<0?'𝕏':(m[1]+(m[2]?'+'+m[2]:''))+'′';
    const card=document.createElement('div');card.className='ahi-card ahi-x-card';
    const heading=document.createElement('div');heading.className='ahi-kind';heading.textContent='𝕏 · TIVERTON TOWN FC · OFFICIAL CLUB POST';
    const date=document.createElement('small');date.textContent=new Date(p.createdAt).toLocaleString('en-GB',{timeZone:'Europe/London',hour12:false});
-   const body=document.createElement('p');body.className='ahi-x-text';const brief=p.text.replace(/\s+/g,' ').trim();const teaser=brief.slice(0,150)+(brief.length>150?'…':'');body.textContent=teaser;
+   const body=document.createElement('p');body.className='ahi-x-text';const brief=p.text.replace(/\s+/g,' ').trim();const teaser=brief.slice(0,150)+(brief.length>150?'…':'');body.textContent=fullTime?p.text:teaser;
    const controls=document.createElement('div');controls.className='ahi-x-actions';
-   const toggle=document.createElement('button');toggle.type='button';toggle.textContent='READ FULL POST ▼';toggle.setAttribute('aria-expanded','false');
-   let expanded=false;toggle.onclick=()=>{expanded=!expanded;body.textContent=expanded?p.text:teaser;toggle.textContent=expanded?'SHOW LESS ▲':'READ FULL POST ▼';toggle.setAttribute('aria-expanded',String(expanded))};
+   const toggle=document.createElement('button');toggle.type='button';toggle.textContent=fullTime?'SHOW LESS ▲':'READ FULL POST ▼';toggle.setAttribute('aria-expanded',String(fullTime));
+   let expanded=fullTime;toggle.onclick=()=>{expanded=!expanded;body.textContent=expanded?p.text:teaser;toggle.textContent=expanded?'SHOW LESS ▲':'READ FULL POST ▼';toggle.setAttribute('aria-expanded',String(expanded))};
    const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='OPEN ON X ↗';
-   controls.append(toggle,link);card.append(heading,date,body,controls);row.append(time,card);
+   controls.append(toggle,link);card.append(heading,date,body);
+   if(fullTime&&archivedFinal&&p.id===archivedFinal.id){
+    const photo=p.media?.find(it=>it.type==='photo'&&String(it.url).startsWith('https://pbs.twimg.com/media/'));
+    if(photo){const pic=document.createElement('img');pic.src=photo.url;pic.alt='Official Tiverton Town full-time result artwork: Tiverton 3–2 Willand';pic.loading='lazy';pic.style.cssText='display:block;width:min(100%,220px);height:auto;margin:12px 0;border-radius:3px';const photoLink=document.createElement('a');photoLink.href=p.url;photoLink.target='_blank';photoLink.rel='noopener noreferrer';photoLink.append(pic);card.append(photoLink)}
+   }
+   card.append(controls);row.append(time,card);
    const items=[...root.querySelectorAll('.ahi-event')];
-   const nearby=minute<0?null:items.find(e=>!e.classList.contains('ahi-x-event')&&Math.abs(Number(e.dataset.minute)-minute)<=2);
-   if(nearby)nearby.after(row);else{const older=items.find(e=>Number(e.dataset.minute)<minute);if(older)root.insertBefore(row,older);else root.append(row)}
+   const nearby=minute<0||fullTime?null:items.find(e=>!e.classList.contains('ahi-x-event')&&Math.abs(Number(e.dataset.minute)-minute)<=2);
+   if(fullTime)root.prepend(row);else if(nearby)nearby.after(row);else{const older=items.find(e=>Number(e.dataset.minute)<minute);if(older)root.insertBefore(row,older);else root.append(row)}
   }
   notice.dataset.loaded='true';notice.textContent=retained.count+' Southern League incidents · '+retained.manualCount+' manual posts · '+used.size+' official X posts recovered.';
  }catch(e){if(panel.isConnected)notice.textContent='Club X posts cannot currently be recovered from the saved collector. Verified incidents remain visible.'}
