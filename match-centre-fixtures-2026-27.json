@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 - Willand result and scorers verified with Southern League",
+  "updated": "2027-01-02T17:02:48.209881+00:00 - verified full-time import",
   "source": "Tiverton Town FC Wix CMS Import1",
   "fixtures": [
     {
@@ -459,7 +459,7 @@
       "opposition": "Exmouth Town",
       "homeAway": "A",
       "competition": "SLD1S",
-      "result": "",
+      "result": "L 1-0",
       "scorers": "",
       "kickOff": "15:00",
       "notes": ""
