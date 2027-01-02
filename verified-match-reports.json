@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2027-01-02",
   "note": "Verified match details are reapplied after automated scraping so goals, substitutions and lineups are not lost.",
   "reportUrls": {
     "2026-10-10": "https://www.tivertontownfc.uk/post/four-goals-four-unbeaten-for-the-yellows",
@@ -5205,6 +5205,368 @@
       "attendanceSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f45ea?tab=lineups",
       "lineupSource": "https://slc-www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f45ea?tab=lineups",
       "verificationNotes": "Final score, attendance, referee, starting XI and bench verified from the official Southern League line-up supplied by the club editor. All goals, substitutions and cards corroborated by the official match API collector at 14:44 UTC. Stoppage-time substitution minutes retain the official displayed 90+ notation."
+    },
+    {
+      "date": "2027-01-02",
+      "venue": "A",
+      "opponent": "Exmouth Town",
+      "opponentLogoUrl": "",
+      "result": "0-1",
+      "goalscorers": "",
+      "starters": [
+        "Louis Smith",
+        "Corey Koerner",
+        "Matt Wood",
+        "Steve Kingdon",
+        "Dan Koita",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Toby Stephens",
+        "Evander Grubb",
+        "Owen Howe",
+        "Aaron Wellington"
+      ],
+      "subs": [
+        "Louis Jagger Cane",
+        "Ryan Keates"
+      ],
+      "starterDetails": [
+        {
+          "name": "Louis Smith",
+          "number": 1,
+          "captain": false,
+          "position": "GK",
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Corey Koerner",
+          "number": 3,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "78",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Matt Wood",
+          "number": 5,
+          "captain": true,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Steve Kingdon",
+          "number": 6,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "40"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Dan Koita",
+          "number": 9,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jacob Wellington",
+          "number": 11,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Jack Kennell",
+          "number": 14,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [
+            {
+              "type": "first_yellow_card",
+              "minute": "71"
+            }
+          ],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Toby Stephens",
+          "number": 15,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Evander Grubb",
+          "number": 18,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "66",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Owen Howe",
+          "number": 19,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Aaron Wellington",
+          "number": 21,
+          "captain": false,
+          "position": null,
+          "onMinute": "",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": false,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "subDetails": [
+        {
+          "name": "Louis Jagger Cane",
+          "number": 10,
+          "captain": false,
+          "position": null,
+          "onMinute": "66",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        },
+        {
+          "name": "Ryan Keates",
+          "number": 30,
+          "captain": false,
+          "position": null,
+          "onMinute": "78",
+          "offMinute": "",
+          "goalCount": 0,
+          "goalMinutes": [],
+          "sub": true,
+          "used": true,
+          "cards": [],
+          "officialGoalEvents": []
+        }
+      ],
+      "players": [
+        "Louis Smith",
+        "Corey Koerner",
+        "Matt Wood",
+        "Steve Kingdon",
+        "Dan Koita",
+        "Jacob Wellington",
+        "Jack Kennell",
+        "Toby Stephens",
+        "Evander Grubb",
+        "Owen Howe",
+        "Aaron Wellington",
+        "Louis Jagger Cane",
+        "Ryan Keates"
+      ],
+      "squadUrl": "https://x.com/tivertontownfc/status/2139371158390689799",
+      "fwpUrl": "https://www.footballwebpages.co.uk/match/2026-2027/southern-football-league-division-one-south/exmouth-town/tiverton-town/584276",
+      "officialReportUrl": "",
+      "upcoming": false,
+      "detailsLevel": "verified-lineups",
+      "eventSource": "https://www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f460e",
+      "notes": "Southern League Division One South. Half-time: Exmouth Town 1–0 Tiverton Town.",
+      "officialIncidents": [
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 14,
+          "player": "Iestyn Christian Harris",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 20,
+          "player": "Matthew James Wright",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "GOAL",
+          "minute": 30,
+          "player": "Benjamin George Steer",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 40,
+          "player": "Steven James Kingdon",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 62,
+          "player": "Oliver William Knowles",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 66,
+          "player": "Louis Jagger Cane",
+          "playerOff": "Evander Marvin Grubb",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "FIRST_YELLOW_CARD",
+          "minute": 71,
+          "player": "Jack William Kennell",
+          "playerOff": "",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 78,
+          "player": "Ryan Richard Keates",
+          "playerOff": "Corey Hayden Koerner",
+          "teamId": "6a0adf9eda5d0d0847a02400",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 82,
+          "player": "Louis Morison",
+          "playerOff": "Ethan Louis Slater",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "eventType": "SUBSTITUTION",
+          "minute": 84,
+          "player": "Ace Aaron High",
+          "playerOff": "Benjamin George Steer",
+          "teamId": "6a0adf9eda5d0d0847a0246b",
+          "score": {
+            "home": 1,
+            "away": 0
+          }
+        }
+      ],
+      "officialIncidentsSource": "https://www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f460e",
+      "halfTime": "0-1",
+      "referee": "Aidan Madden",
+      "attendance": 562,
+      "attendanceSource": "https://www.southern-football-league.co.uk/match/6a5a1da9ce9ef452b61f460e",
+      "lineupSource": "https://www.footballwebpages.co.uk/match/2026-2027/southern-football-league-division-one-south/exmouth-town/tiverton-town/584276",
+      "verificationNotes": "Starting XI, captain, shirt numbers and complete two-player bench cross-checked against Tiverton Town's published lineup graphic and Football Web Pages match 584276. Final score, half-time, referee and attendance verified in the official Southern League match API; all ten recorded incidents corroborated by Football Web Pages final match detail. Official substitution/card minutes used. Club lineup post: https://x.com/tivertontownfc/status/2139371158390689799"
     }
   ],
   "verifiedCards": {
